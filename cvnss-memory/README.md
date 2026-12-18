@@ -4,6 +4,8 @@
 
 Đây là lớp tri thức chuyên ngành có nguồn, version, hash và truy xuất có kiểm soát cho AI/Agent. Nó mở rộng fork OwnBrain thay vì sửa DB hoặc sao chép logic phân quyền của upstream. Không cần model, API key LLM, GPU, database mới hoặc npm dependency để chạy lớp tri thức.
 
+**Cổng tra cứu công khai:** [BilaBrain GitHub Pages](https://xulytiengviet.github.io/BilaBrain/) đọc trực tiếp snapshot khóa SHA-256 và schema MCP từ cùng nhánh main; không phát converter, không phải endpoint MCP.
+
 ## 1. Hai miền bộ nhớ không trộn lẫn
 
 ```mermaid
@@ -42,7 +44,7 @@ MCP stdio: `node src/cli.mjs mcp`. Trong một checkout có cả OwnBrain: tại
 
 **Claude Code plugin**: dùng thư mục `cvnss-memory` làm plugin root, ví dụ `claude --plugin-dir /absolute/BilaBrain/cvnss-memory`; file `.claude-plugin/plugin.json`, `.mcp.json`, `skills/cvnss-memory/SKILL.md` dùng chung core. Cấu hình MCP trực tiếp là phương án tương thích nếu client không dùng plugin-dir. Codex dùng [TOML mẫu](plugins/codex.example.toml). Cursor, VS Code, Claude Desktop và các client MCP stdio dùng config tương ứng của host.
 
-**ChatGPT web / cloud agent**: host cần hỗ trợ kết nối remote MCP hoặc Action. Khởi động dịch vụ chỉ đọc, triển khai HTTPS với reverse proxy do chủ sở hữu quản lý; [OpenAPI](plugins/openapi.json) và [remote MCP config](plugins/mcp.remote.example.json) là mẫu, phải thay host và cấu hình quyền. Có bản Site-hosted riêng tư cho ChatGPT với 11 công cụ tri thức/toán học, dùng cùng core và snapshot; ba công cụ oracle chỉ chạy cục bộ. Xem [hosted profile](docs/HOSTED.md). Tệp [bootstrap Markdown](plugins/KNOWLEDGE_CONTEXT.md) dùng cho Knowledge/Agent Instructions ở nền tảng không có tool. Không nhúng API key.
+**ChatGPT web / cloud agent**: host cần hỗ trợ kết nối remote MCP hoặc Action. Khởi động dịch vụ chỉ đọc, triển khai HTTPS với reverse proxy do chủ sở hữu quản lý; [OpenAPI](plugins/openapi.json) và [remote MCP config](plugins/mcp.remote.example.json) là mẫu, phải thay host và cấu hình quyền. Có bản Site-hosted riêng tư cho ChatGPT với 11 công cụ tri thức/toán học, dùng cùng core và snapshot (đã kiểm tra live 4 lời gọi, digest khớp ngày 18/12/2026); ba công cụ oracle chỉ chạy cục bộ. Xem [hosted profile](docs/HOSTED.md). Tệp [bootstrap Markdown](plugins/KNOWLEDGE_CONTEXT.md) dùng cho Knowledge/Agent Instructions ở nền tảng không có tool. Không nhúng API key.
 
 **DeepSeek / OpenAI-compatible / Claude API:** bộ function schema [OpenAI](plugins/openai.tools.json) / [Claude](plugins/claude.tools.json), SDK JS/Python; host gửi tools cho model rồi thực thi các tool call và trả lại model. Không cần sửa trọng số hay fine-tune.
 

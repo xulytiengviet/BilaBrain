@@ -3,10 +3,16 @@ on:
   push:
     paths:
       - 'cvnss-memory/**'
+      - 'site/**'
+      - 'index.html'
+      - '.nojekyll'
       - '.github/workflows/cvnss-memory.yml'
   pull_request:
     paths:
       - 'cvnss-memory/**'
+      - 'site/**'
+      - 'index.html'
+      - '.nojekyll'
       - '.github/workflows/cvnss-memory.yml'
   workflow_dispatch:
 permissions:
@@ -30,6 +36,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm test
+      - run: node --test ../site/portal.test.mjs
       - run: python tests/python_smoke.py
       - run: npm run generate
       - run: git diff --exit-code -- plugins

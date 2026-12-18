@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="BilaBrain: bộ nhớ CVNSS4.0 có nguồn và phiên bản cho ChatGPT, Claude, DeepSeek và các AI agent.">
+<title>BilaBrain · CVNSS4.0 Agent Memory</title>
+<link rel="stylesheet" href="./site/style.css">
+<script type="module" src="./site/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#knowledge">Đến nội dung</a>
+<header class="top"><div class="shell top-inner">
+<a class="brand" href="./"><span class="mark" aria-hidden="true">−0+</span> BilaBrain <small>CVNSS4.0</small></a>
+<nav aria-label="Điều hướng"><a href="#knowledge">Tri thức</a><a href="#math">Toán học</a><a href="#ecosystem">Hệ sinh thái</a><a href="#integrate">Tích hợp</a><a href="#audit">Kiểm chứng</a></nav>
+<a class="github" href="https://github.com/xulytiengviet/BilaBrain">GitHub ↗</a>
+</div></header>
+<main class="shell">
+<section class="hero">
+<p class="eyebrow">BilaBrain / Bộ nhớ chuyên ngành cho AI</p>
+<h1>Một nguồn tri thức.<br> <span>Nhiều AI Agent.</span></h1>
+<p class="lead">Tra cứu bản chất, công thức CVNSS4.0, Base27, trit, kiến trúc vòng, runtime và toàn bộ hệ sinh thái được tham chiếu. Kết nối bằng SDK, MCP và function calling — không cần huấn luyện lại mô hình.</p>
+<div class="actions"><a class="button primary" href="#knowledge">Tra cứu tri thức →</a><a class="button" href="#integrate">Tích hợp AI</a><a class="button" href="https://github.com/xulytiengviet/BilaBrain/tree/main/cvnss-memory">Mã nguồn SDK</a></div>
+<div id="status" class="status" role="status" aria-live="polite">Đang đọc và kiểm tra snapshot SHA-256…</div>
+<noscript><p class="status error">Bật JavaScript để tra cứu và xác minh dữ liệu, hoặc đọc <a href="https://github.com/xulytiengviet/BilaBrain/tree/main/cvnss-memory">tài liệu trên GitHub</a>.</p></noscript>
+<div id="stats" class="stats" aria-label="Phạm vi dữ liệu" hidden></div>
+</section>
+<section class="section" id="knowledge">
+<div class="section-head"><div><h2>Kho tri thức CVNSS4.0</h2></div><a href="./cvnss-memory/data/cards.json">cards.json ↗</a></div>
+<p>Mỗi thẻ lưu nội dung Việt–Anh, giới hạn áp dụng, quan hệ và nguồn kiểm chứng. Tìm kiếm theo từ khóa, không phải suy diễn của mô hình.</p>
+<div class="workspace">
+<aside class="filter"><label for="search">Tìm từ khóa / mã thẻ</label><input id="search" type="search" placeholder="Ví dụ: kiến trúc vòng" maxlength="512" disabled><label for="topic">Chủ đề</label><select id="topic" disabled><option value="">Tất cả chủ đề</option></select><p id="card-count" class="muted" aria-live="polite"></p><div id="cards" class="results" aria-label="Kết quả tra cứu"></div></aside>
+<article class="detail" id="card-detail" aria-live="polite" tabindex="-1"><p class="muted">Đang nạp kho tri thức…</p></article>
+</div>
+</section>
+<section class="section" id="math">
+<div class="section-head"><div><h2>Base27 &amp; vòng CRT108</h2></div><a href="?card=math.ring#knowledge">Đặc tả nguồn ↗</a></div>
+<p>Hai bit và ba trit biểu diễn hai phần dư của vòng 108. Hai profile Base27 có thứ tự và bảng ký hiệu khác nhau. Không xem trạng thái CRT là mã âm tiết.</p>
+<div class="math-grid">
+<div class="panel"><h3>Thử nghiệm CRT108</h3><p class="formula">ℤ/108 ≅ ℤ/4 × ℤ/27<br>n = (81a + 28b) mod 108</p><label for="ring">Trạng thái n (0–107)</label><input id="ring" type="number" min="0" max="107" step="1" value="54" disabled><output id="ring-result" class="math-output" aria-live="polite">—</output></div>
+<div class="panel"><h3>Ánh xạ ký hiệu ↔ 3 trit</h3><label for="profile">Profile bắt buộc</label><select id="profile" disabled><option value="cdc-msb-space-last">CDC · MSB · space cuối</option><option value="ring-lsb-space-first">Ring · LSB · space đầu</option></select><label for="symbol">Ký hiệu trong bảng chữ</label><select id="symbol" disabled></select><output id="base-result" class="math-output" aria-live="polite">—</output><p><a href="?card=math.base27#knowledge">Giới hạn và nguồn Base27 ↗</a></p></div>
+</div>
+</section>
+<section class="section" id="ecosystem">
+<div class="section-head"><div><h2>Hệ sinh thái mã nguồn</h2></div><a href="./cvnss-memory/data/catalog.json">catalog.json ↗</a></div>
+<p>Phân biệt danh mục chuyên ngành, tài liệu khóa commit và kho được phát hiện. Không phải mọi kho đều đã kiểm toán runtime hoặc được phép phân phối lại.</p>
+<div class="controls"><div><label for="scope">Phạm vi</label><select id="scope" disabled><option value="registry">Danh mục chuyên ngành</option><option value="reviewed">Tài liệu Git khóa commit</option><option value="discovery">Khám phá kho công khai</option></select></div><div><label for="repo-search">Tìm kho / công nghệ</label><input id="repo-search" type="search" placeholder="B27, TinyKk, G2P…" maxlength="256" disabled></div></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Tên / nguồn</th><th scope="col">Lớp / thông tin</th><th scope="col">Chứng cứ</th></tr></thead><tbody id="repos"></tbody></table></div>
+<div class="pager"><p id="repo-count" aria-live="polite"></p><button id="prev" disabled>← Trước</button><button id="next" disabled>Sau →</button></div>
+</section>
+<section class="section" id="integrate">
+<div class="section-head"><div><h2>SDK · MCP · Plugin</h2></div><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/docs/INTEGRATION.md">Tài liệu tích hợp ↗</a></div>
+<div class="integration-grid">
+<article class="panel"><h3>Local / Node.js 22+</h3><p>Không cần tải model, API key LLM hay npm dependency cho lớp tri thức.</p><pre id="quick">git clone https://github.com/xulytiengviet/BilaBrain.git
+cd BilaBrain/cvnss-memory
+node src/cli.mjs status
+node src/cli.mjs search "Base27 CRT108"
+node src/cli.mjs mcp</pre><button class="copy" data-copy="quick">Sao chép lệnh</button></article>
+<article class="panel"><h3>ChatGPT / Agent cloud</h3><p>Plugin riêng của chủ sở hữu: dùng chung snapshot, chỉ đọc. ChatGPT hoặc agent khác cần hỗ trợ MCP/Action và dịch vụ HTTPS có xác thực.</p><p id="hosted-note" class="muted">Đang kiểm tra hồ sơ phiên bản…</p><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/docs/HOSTED.md">Hosted profile ↗</a></article>
+<article class="panel"><h3>Claude / Codex / MCP</h3><p>Cấu hình stdio với đường dẫn tuyệt đối. Claude Code cũng có plugin root; Codex dùng TOML mẫu.</p><ul><li><a href="./cvnss-memory/plugins/mcp.local.example.json">MCP local config</a></li><li><a href="./cvnss-memory/plugins/codex.example.toml">Codex config</a></li><li><a href="https://github.com/xulytiengviet/BilaBrain/tree/main/cvnss-memory/.claude-plugin">Claude Code plugin</a></li></ul></article>
+<article class="panel"><h3>DeepSeek / API / SDK</h3><p>Host gửi schema tool, thực thi tool call và trả kết quả cho model. Các file sau là schema / context, không phải gói đã xuất bản lên registry.</p><ul><li><a href="./cvnss-memory/plugins/openai.tools.json">OpenAI-compatible / DeepSeek</a> · <a href="./cvnss-memory/plugins/claude.tools.json">Claude API</a></li><li><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/src/client.mjs">JS SDK</a> · <a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/python/bilabrain.py">Python SDK</a></li><li><a href="./cvnss-memory/plugins/openapi.json">OpenAPI</a> · <a href="./cvnss-memory/plugins/mcp.remote.example.json">Remote MCP mẫu</a></li><li><a href="./cvnss-memory/plugins/KNOWLEDGE_CONTEXT.md">Context cho agent không có tool</a></li></ul></article>
+</div>
+<h3>Danh mục công cụ <a class="inline-link" href="./cvnss-memory/plugins/mcp.tools.json">Schema MCP ↗</a></h3>
+<div id="tools" class="tool-grid"></div>
+<p class="muted">Ba tool oracle yêu cầu converter được phép cung cấp cục bộ và trùng SHA-256. Trang này không phát converter, không lưu dữ liệu cá nhân, không phải endpoint MCP/REST.</p>
+</section>
+<section class="section" id="audit">
+<div class="section-head"><div><h2>Toàn vẹn &amp; nghiệm thu</h2></div><a href="./cvnss-memory/data/lock.json">Snapshot lock ↗</a></div>
+<div class="audit-grid"><article class="panel"><h3>Snapshot đang sử dụng</h3><dl id="digests" class="digests"></dl><p class="muted">SHA-256 phát hiện lệch dữ liệu so với lock cùng bản phát hành; không thay thế chữ ký số hoặc thẩm định nguồn.</p></article><article class="panel"><h3>Kết quả kiểm chứng</h3><div id="audit-result"></div><ul><li><a href="./cvnss-memory/docs/audit-local.json">Báo cáo test tham chiếu</a></li><li><a href="./site/verification.json">Hồ sơ kiểm tra plugin thực tế</a></li><li><a href="https://github.com/xulytiengviet/BilaBrain/actions/workflows/cvnss-memory.yml">CI hiện hành</a></li><li><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/docs/KNOWLEDGE.md">Chính sách nguồn</a></li></ul></article></div>
+<p>CVNSS4.0 là hệ thống chữ viết song song với Quốc Ngữ, tác giả công trình gốc Kiều Trường Lâm và Trần Tư Bình. Long Ngo phát triển hệ sinh thái phần mềm. Bộ nhớ chuyên ngành chỉ đọc và bộ nhớ riêng của OwnBrain là hai miền độc lập.</p>
+</section>
+</main>
+<footer class="shell footer"><span>BilaBrain · CVNSS4.0 · Long Ngo</span><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/README.md">OwnBrain upstream</a><a href="https://github.com/xulytiengviet/BilaBrain/blob/main/cvnss-memory/LICENSE">License</a></footer>
+</body>
+</html>

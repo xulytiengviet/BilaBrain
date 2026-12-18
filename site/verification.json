@@ -1,0 +1,35 @@
+{
+  "schema": "bilabrain.hosted-verification/1",
+  "checked": "2026-12-18",
+  "reference_commit": "a731c3cf48b99ff78f30ee3f11ef1b98b76a101b",
+  "version": "0.1.0",
+  "knowledge_sha256": "2dba6a2be9ec4c4b3f7ec6ecb3b2958a6412d026cc3a1f397ed7ac82ffeb8629",
+  "catalog_sha256": "b09f0ca3e38ebaac3a145617ce90e17a31be3ea94ce318b4d51e93e01a2fd195",
+  "transport": "sites-private",
+  "available_tools": 11,
+  "oracle_configured": false,
+  "checks": [
+    {
+      "tool": "cvnss_status",
+      "ok": true
+    },
+    {
+      "tool": "cvnss_get",
+      "id": "math.ring",
+      "ok": true
+    },
+    {
+      "tool": "cvnss_ring108",
+      "state": 54,
+      "reconstructed": 54,
+      "ok": true
+    },
+    {
+      "tool": "cvnss_search",
+      "query": "kiến trúc vòng",
+      "first_id": "math.ring",
+      "ok": true
+    }
+  ],
+  "scope": "Observed live private ChatGPT plugin calls; no public service or other vendor end-to-end claim."
+}

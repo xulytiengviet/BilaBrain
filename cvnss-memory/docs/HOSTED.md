@@ -1,6 +1,6 @@
 # Hosted knowledge profile — same snapshot, private installation
 
-The owner-private ChatGPT Sites deployment was reported succeeded and MCP-ready on 2026-12-18. The platform returned a canonical private plugin and reported it already installed. The current authoring chat did not yet expose its tools, so user verification in a new conversation is necessary. No credentials, project identifiers or private endpoint are embedded in this public repository.
+The owner-private ChatGPT Sites deployment was reported succeeded and MCP-ready on 2026-12-18. The platform returned a canonical private plugin and reported it already installed. Live private plugin verification on 2026-12-18 succeeded: `cvnss_status`, `cvnss_get(math.ring)`, `cvnss_ring108(54)`, and `cvnss_search("kiến trúc vòng")`. Both card and catalog digests matched the GitHub snapshot, CRT reconstructed 54, and the search ranked math.ring first. See [the dated verification record](../../site/verification.json). This confirms the private ChatGPT installation, not other users or clients. No credentials, project identifiers or private endpoint are embedded in this public repository.
 
 ## Rebuild Worker
 

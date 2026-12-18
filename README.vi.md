@@ -1,6 +1,6 @@
 # BilaBrain — Bộ nhớ CVNSS4.0 cho AI/Agent
 
-**CVNSS Memory v0.1.0** · Long Ngo. Lớp tri thức chỉ đọc có 36 thẻ song ngữ, 57 tài liệu Git khóa commit/blob, danh mục 49 dự án và 352 kho công khai để khám phá; 14 công cụ cùng schema cho MCP, REST, SDK và plugin. [Hướng dẫn tích hợp](cvnss-memory/README.md) · [Báo cáo test](cvnss-memory/docs/audit-local.json). Giữ nguyên toàn bộ bộ nhớ riêng, phân quyền, lưu trữ và mã upstream OwnBrain.
+**CVNSS Memory v0.1.0** · Long Ngo. Lớp tri thức chỉ đọc có 36 thẻ song ngữ, 57 tài liệu Git khóa commit/blob, danh mục 49 dự án và 352 kho công khai để khám phá; 14 công cụ cùng schema cho MCP, REST, SDK và plugin. [Cổng tri thức trực tuyến](https://xulytiengviet.github.io/BilaBrain/) · [Hướng dẫn tích hợp](cvnss-memory/README.md) · [Báo cáo test](cvnss-memory/docs/audit-local.json). Giữ nguyên toàn bộ bộ nhớ riêng, phân quyền, lưu trữ và mã upstream OwnBrain.
 
 ```sh
 cd cvnss-memory
@@ -9,7 +9,7 @@ node src/cli.mjs search "kiến trúc vòng CRT108"
 node src/cli.mjs mcp
 ```
 
-Không nhúng converter chưa được phép phân phối hoặc dữ liệu cá nhân. Đã provision plugin ChatGPT riêng tư với 11 công cụ dùng chung; xem [hosted profile](cvnss-memory/docs/HOSTED.md). Chưa đăng ký marketplace công khai hoặc kiểm thử tài khoản vendor khác.
+Không nhúng converter chưa được phép phân phối hoặc dữ liệu cá nhân. Plugin ChatGPT riêng tư với 11 công cụ dùng chung đã được kiểm tra trực tiếp ngày 18/12/2026 (4 lời gọi thành công, digest khớp); xem [hosted profile](cvnss-memory/docs/HOSTED.md). Chưa đăng ký marketplace công khai hoặc kiểm thử tài khoản vendor khác.
 
 ---
 
