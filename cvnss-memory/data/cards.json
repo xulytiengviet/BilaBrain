@@ -1,0 +1,937 @@
+{
+  "schema": "bilabrain.knowledge/1",
+  "version": "0.1.0",
+  "as_of": "2026-12-18",
+  "cards": [
+    {
+      "id": "cvnss.identity",
+      "topic": "language",
+      "title": "CVNSS4.0 là gì? / Identity",
+      "vi": "Chữ VN Song Song 4.0 là hệ thống viết song song với Chữ Quốc Ngữ (CQN), dựa trên quy tắc rút gọn Chữ Việt Nhanh (CVN) và Ký hiệu dấu (KHD). Dùng chữ cái Latin cơ bản để mã hóa các dạng chính tả tiếng Việt; ý nghĩa và phát âm cần được quy chiếu về CQN. Tác giả công trình gốc: Kiều Trường Lâm và Trần Tư Bình (đăng ký quyền tác giả 1850/2020/QTG, 25/3/2020 theo nguồn tác giả); Long Ngo phát triển phần mềm và hệ sinh thái tính toán.",
+      "en": "CVNSS4.0 is a parallel Vietnamese writing representation derived from Quốc Ngữ through CVN abbreviation and KHD diacritic suffixes, not a replacement. Credit the original authors Kiều Trường Lâm and Trần Tư Bình; Long Ngo develops the software ecosystem.",
+      "limitations": "Không phải ngôn ngữ tự nhiên mới, không phải chuẩn bắt buộc, không đồng nhất với cách bỏ dấu đơn thuần.",
+      "sources": [
+        "official-formula",
+        "CVNSS4.0",
+        "cvnss-site"
+      ],
+      "related": [
+        "cvnss.formula",
+        "cvnss.ambiguity",
+        "ecosystem.architecture"
+      ],
+      "keywords": [
+        "definition",
+        "ban chat",
+        "tac gia",
+        "CQN CVN KHD"
+      ],
+      "evidence": "original_source"
+    },
+    {
+      "id": "cvnss.formula",
+      "topic": "language",
+      "title": "Công thức CVNSS4.0 / Transformation pipeline",
+      "vi": "Quy trình khái niệm: CQN → phân tích âm tiết (âm đầu, vần, thanh) → CVN rút gọn → KHD mã hóa dấu cuối âm tiết → CVSS không dấu. CVN gồm năm nhóm: lược sắc ở cuối c/p/t; Y/UY theo ngoại lệ; phụ âm đầu; phụ âm cuối; rút gọn 56 vần dài. KHD áp dụng sau CVN theo nhóm dấu phụ và thanh, không thay từng ký tự Unicode riêng lẻ. Ví dụ oracle: Tôi yêu tiếng Việt → Toiy iwy tizb Vidf.",
+      "en": "Conceptual pipeline: CQN → onset/rime/tone → five CVN shortening groups → KHD suffix coding → CVSS. Conversion is contextual within a syllable and must use a pinned oracle.",
+      "limitations": "Đây là diễn giải quy tắc công khai, không phải mã thực thi. Mode cqn/cvn/cvss là dạng đầu vào; KHD là thành phần quy tắc, không phải mode thứ tư.",
+      "sources": [
+        "official-formula",
+        "oracle-audit",
+        "CVNSS4.0"
+      ],
+      "related": [
+        "cvnss.cvn",
+        "cvnss.khd",
+        "cvnss.oracle"
+      ],
+      "keywords": [
+        "cong thuc",
+        "quy tac",
+        "5 nhom",
+        "syllable"
+      ],
+      "evidence": "original_source"
+    },
+    {
+      "id": "cvnss.cvn",
+      "topic": "language",
+      "title": "Năm nhóm CVN / CVN five rule classes",
+      "vi": "CVN vẫn có dấu. 1) Bỏ sắc khi âm cuối c,p,t theo công thức. 2) Y→I, UY→Y khi phù hợp; giữ AY/ÂY. 3) Âm đầu PH→F, QU→Q, K→C, KH→K, D→Z, Đ→D, GI→J, GH→G, NG/NGH→W. 4) Âm cuối NG→G, NH→H, CH→K. 5) 56 vần dài rút về hai ký tự bằng kết hợp giảm nguyên âm ghép và mã âm cuối. Ví dụ chính thức viết → CVN vid → CVSS vidb; API audit-safe có trường cvn nhưng giá trị có thể khác CVN có dấu trong công thức gốc.",
+      "en": "Five CVN rule classes: checked-tone shortening, Y/UY normalization with exceptions, onset shortening, coda shortening and contraction of 56 long rimes.",
+      "limitations": "Không áp dụng thay thế regex toàn văn: ảnh hưởng thứ tự, âm đầu rỗng, i/y, từ ngoại ngữ và bản vá. Ví dụ minh họa; output thực tế của oracle là ưu tiên khi dùng SDK.",
+      "sources": [
+        "official-formula",
+        "oracle-audit"
+      ],
+      "related": [
+        "cvnss.khd",
+        "cvnss.rimes",
+        "cvnss.ambiguity"
+      ],
+      "keywords": [
+        "phu am",
+        "van",
+        "viet nhanh",
+        "onset coda"
+      ],
+      "evidence": "original_source"
+    },
+    {
+      "id": "cvnss.rimes",
+      "topic": "language",
+      "title": "Rút gọn vần / Long-rime contractions",
+      "vi": "Ở nhóm 56 vần, hạt nhân ghép uyê→y, iê/yê→i, uô→u, ươ→ư, uâ→â, uơ→ơ, oă→ă, oe→e, oa→o (oay→a). Âm cuối ghép dùng t→d, p→f, c→s, n→l, m→v, ng→z, o/u→w, i/y→j. Ví dụ iêng→iz, uông→uz, ương→ưz. Vần oanh/oach/uênh/uêch theo nhóm âm cuối, không theo phép rút này.",
+      "en": "Long-rime shortening combines nucleus and coda transforms; it is a defined family of rimes, not a Cartesian product of all substitutions.",
+      "limitations": "Không dựng mọi tổ hợp cơ học; bảng vần hợp lệ, ngoại lệ và thanh cần oracle.",
+      "sources": [
+        "official-formula",
+        "CVNSS4.0"
+      ],
+      "related": [
+        "cvnss.cvn",
+        "cvnss.khd"
+      ],
+      "keywords": [
+        "56 van",
+        "rime contraction"
+      ],
+      "evidence": "original_source"
+    },
+    {
+      "id": "cvnss.khd",
+      "topic": "language",
+      "title": "Ký hiệu dấu KHD / Tone and modifier suffixes",
+      "vi": "Thứ tự thanh sắc,huyền,hỏi,ngã,nặng: nhóm dấu nón (â,ê,ô) dùng B,D,Q,G,F; nhóm trăng/móc (ă,ơ,ư) dùng X,K,V,W,H; nhóm không dấu phụ dùng J,L,Z,S,R. Thanh ngang có nón dùng Y, có trăng/móc dùng O, P là ký hiệu phân biệt một số vần đã rút (không phải dấu thanh). Tổng 18 ký hiệu; sắc ở cuối c/p/t thuộc ngoại lệ. Ví dụ: long→logp để tránh log (lỗ).",
+      "en": "KHD encodes five non-level tones by modifier family; for level tone Y denotes circumflex, O denotes breve/horn, P disambiguates selected contracted rimes. Consult the official rules and oracle.",
+      "limitations": "Không đọc mọi chữ cuối như dấu; cùng chữ có thể là âm cuối hoặc dấu. Không suy ra từ chỉ có ASCII.",
+      "sources": [
+        "official-formula",
+        "oracle-audit"
+      ],
+      "related": [
+        "cvnss.formula",
+        "cvnss.ambiguity"
+      ],
+      "keywords": [
+        "dau thanh",
+        "dau phu",
+        "18 ky hieu",
+        "tone"
+      ],
+      "evidence": "original_source"
+    },
+    {
+      "id": "cvnss.oracle",
+      "topic": "language",
+      "title": "Oracle, kiểm toán và API / Authorised converter",
+      "vi": "Oracle 5.0.0-audit-safe, SHA-256 8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708. Kiểm tra tệp đính kèm ngày 18/12/2026: 758 base rows; 324+12 patch entries=336; 56 ambiguity groups và canonical policies; 5 critical collisions; max hai ứng viên cho vần; 0 silent reverse overwrite; 23/23 self-test. API convert(text,mode), fromCqn, fromCvn, fromCvss, inspectWord, candidatesForWord, audit, selfTest. BilaBrain chỉ nạp bản được cấp quyền cục bộ, kiểm hash và self-test.",
+      "en": "Verified attachment: audit-safe 5.0.0, 758 base rows, 336 patches, 56 ambiguity groups, five critical collisions, 23 self-tests passed. Treat converter output as versioned executable evidence.",
+      "limitations": "23 ca nội bộ không phải tỷ lệ chính xác trên corpus. Không phân phối lại oracle hoặc giả lập nếu vắng tệp.",
+      "sources": [
+        "oracle-audit",
+        "CVNSS4.0",
+        "cvnss-site"
+      ],
+      "related": [
+        "cvnss.ambiguity",
+        "memory.governance"
+      ],
+      "keywords": [
+        "audit",
+        "758",
+        "759",
+        "336",
+        "23",
+        "converter"
+      ],
+      "evidence": "local_observation"
+    },
+    {
+      "id": "cvnss.ambiguity",
+      "topic": "language",
+      "title": "Nhập nhằng, khả nghịch và bảo toàn Unicode",
+      "vi": "CVNSS4.0 là ánh xạ nhiều-một trên miền văn bản. ed có thể là ề hoặc oet; bản audit-safe chọn ề theo canonical, vẫn lưu ứng viên. Năm nhóm va chạm ngắn ed/es/od/of/os phải được kiểm tra. Giữ nguyên UTF-8/CQN, span và ứng viên; dùng ngữ cảnh (lattice, Viterbi/Prolog/LLM có abstain) hoặc sidecar có phiên bản khi cần round-trip tuyệt đối. Không tự động đổi mã lạ hoặc suy đoán một cách viết duy nhất.",
+      "en": "Many-to-one encodings prevent universal inversion. Preserve original UTF-8 or versioned recovery tags, keep candidates and distinguish canonical decoding from exact reconstruction.",
+      "limitations": "Không được gọi '100% lossless' đối với CVSS thuần; checksum chỉ kiểm toàn vẹn khi digest đáng tin.",
+      "sources": [
+        "oracle-audit",
+        "thuyettamphan",
+        "B27-G2P",
+        "cdc-spec"
+      ],
+      "related": [
+        "cvnss.oracle",
+        "math.base27",
+        "reasoning.kifa",
+        "reasoning.vipath"
+      ],
+      "keywords": [
+        "ambiguity",
+        "collision",
+        "ed",
+        "lossless",
+        "kha nghich"
+      ],
+      "evidence": "local_observation"
+    },
+    {
+      "id": "cvnss.advantages",
+      "topic": "language",
+      "title": "Ưu điểm, giả thuyết và điều kiện đo",
+      "vi": "Ưu điểm thiết kế: mã chữ cơ bản thuận tiện trao đổi ASCII; rút gọn một số chữ; cấu trúc âm tiết có thể dùng làm feature/ID; tái sử dụng trong bộ gõ, G2P, corpus, compiler, IoT. Base27 tạo song ánh toán học ba trit cho 27 ký hiệu. Luôn đo byte cả metadata, token theo tokenizer thật, chất lượng ASR/NLP, latency, RAM và năng lượng trên cùng dữ liệu, phần cứng và cấu hình. Tính gọn không tự động suy ra nén tốt, mô hình thông minh hơn hoặc giảm điện năng.",
+      "en": "Design benefits include ASCII interoperability, shorter representations for selected syllables and structural features; empirical superiority is conditional on matched benchmark evidence.",
+      "limitations": "Ước tính lợi ích của tác giả và benchmark mô phỏng không phải số đo phổ quát.",
+      "sources": [
+        "official-formula",
+        "thuyettamphan",
+        "B27",
+        "TritCore"
+      ],
+      "related": [
+        "math.base27",
+        "math.packing",
+        "memory.governance"
+      ],
+      "keywords": [
+        "uu diem",
+        "advantages",
+        "benchmark",
+        "compression",
+        "energy"
+      ],
+      "evidence": "analysis"
+    },
+    {
+      "id": "math.base27",
+      "topic": "math",
+      "title": "Base27: song ánh 27 ký hiệu ↔ 3 trit",
+      "vi": "Ba trit cân bằng t∈{-1,0,+1} có 3³=27 trạng thái. Với MSB-first, digit d=9(t0+1)+3(t1+1)+(t2+1) trong 0..26; giá trị cân bằng d−13. Cần khai báo alphabet và thứ tự. CDCABI/HAIF/TritCore dùng a..z rồi space (space=26), MSB-first. RingCore dùng space rồi A..Z (space=0), LSB-first: d=(t0+1)+3(t1+1)+9(t2+1). Hai profile khác nhau, chuyển qua ký hiệu hoặc digit có quy ước, không reinterpret bytes.",
+      "en": "27=3³; each digit has one three-trit representation in a declared ordering. CDCABI uses lowercase a-z then space, MSB first; RingCore uses space then uppercase A-Z, LSB first. These are distinct profiles.",
+      "limitations": "Chỉ song ánh trong một alphabet/profile; chữ hoa, dấu câu, Unicode và token IDs không tự được bảo toàn.",
+      "sources": [
+        "cdc-abi",
+        "haif-profile",
+        "ring-core",
+        "ecosystem",
+        "TritCore"
+      ],
+      "related": [
+        "math.ring",
+        "math.packing",
+        "math.trit"
+      ],
+      "keywords": [
+        "base27",
+        "base 27",
+        "alphabet",
+        "msb",
+        "lsb",
+        "song anh"
+      ],
+      "evidence": "mathematical"
+    },
+    {
+      "id": "math.trit",
+      "topic": "math",
+      "title": "Trit cân bằng / Balanced ternary algebra",
+      "vi": "Trit có giá trị −1,0,+1. Biểu diễn số nguyên cân bằng là tổng Σ t_i·3^i với carry chuẩn; không cộng từng trit không nhớ. Trong dot product trọng số tam phân W, y=Σ a_i t_i: hạng t_i=0 bỏ qua, +1 cộng, −1 trừ. Khi lượng tử hóa thực, nhân scale activation và weight sau tổng phù hợp ABI; độ chính xác tích lũy, saturation và dtype phải khai báo.",
+      "en": "A balanced trit is -1,0,+1. Integer values are positional with carries; ternary-weight products permit signed add/subtract/skip before applying explicit scales.",
+      "limitations": "Định dạng trọng số tam phân không biến toàn bộ mạng hay chip nhị phân thành máy tam phân vật lý.",
+      "sources": [
+        "cdc-abi",
+        "TritCore",
+        "ternary-eco",
+        "BaTrit"
+      ],
+      "related": [
+        "math.base27",
+        "math.packing",
+        "model.cdcabi"
+      ],
+      "keywords": [
+        "trit",
+        "tam phan",
+        "bitnet",
+        "dot product",
+        "quantization"
+      ],
+      "evidence": "mathematical"
+    },
+    {
+      "id": "math.packing",
+      "topic": "math",
+      "title": "Định dạng đóng gói / Packing profiles",
+      "vi": "CDC-T5 dùng năm trit MSB-first, mỗi chữ số t+1; dãy base-3 nằm trong byte 0..242, 243..255 phải từ chối; pad trit −1 và lưu độ dài. 1.6 bit/trit chưa tính metadata/padding. B27 RC3 đóng năm ký hiệu/ba byte big-endian; B27N/B27T/B27F, TCB1/TCW1, CDC-T5, BaTrit và GGUF I2_S là định dạng riêng. Base27 byte-pair (CIR/Ring) là transport, không phải nén. Không tái diễn giải trọng số giữa ABI khác.",
+      "en": "Five trits per byte in CDC-T5 (0..242) is a specific format. B27 symbol packing, TritCore weights, BaTrit and GGUF I2_S are distinct contracts.",
+      "limitations": "Chỉ benchmark tổng bytes, thời gian và chất lượng mới cho phép kết luận lợi ích nén.",
+      "sources": [
+        "cdc-abi",
+        "cdc-spec",
+        "B27",
+        "TritCore",
+        "CVNSS4.0-CIR"
+      ],
+      "related": [
+        "math.base27",
+        "model.cdcabi"
+      ],
+      "keywords": [
+        "packing",
+        "T5",
+        "weight",
+        "B27N",
+        "GGUF"
+      ],
+      "evidence": "reference"
+    },
+    {
+      "id": "math.ring",
+      "topic": "math",
+      "title": "CRT108 / Kiến trúc vòng 108",
+      "vi": "108=4×27=2²×3³, gcd(4,27)=1. CRT ψ(n)=(n mod 4,n mod 27); n=(81a+28b) mod 108, tương đương b+27·[3(a−b)]mod4. Hai bit biểu diễn a và ba trit biểu diễn b theo profile. Mô hình 6 nguyên âm gốc ×3 họ dấu phụ ×6 thanh: E_G=18ν+6μ+τ. 72/108 ô hợp lệ theo danh mục nguyên âm (a/â/ă:18; e/ê:12; i:6; o/ô/ơ:18; u/ư:12; y:6).",
+      "en": "CRT gives Z/108 ≅ Z/4 × Z/27. The 6×3×6 vowel-family-tone lattice is a separate abstract model; 72 cells are orthographically valid under its mask.",
+      "limitations": "108 không phải 5 trit (3⁵=243), không phải bảng bao phủ mọi âm tiết. Z4 không đẳng cấu Z2×Z2; bit pair là biểu diễn tập hợp.",
+      "sources": [
+        "ring-paper",
+        "ring-core",
+        "cdc-abi"
+      ],
+      "related": [
+        "math.phase",
+        "math.base27"
+      ],
+      "keywords": [
+        "kien truc vong",
+        "ring",
+        "CRT",
+        "108",
+        "72",
+        "2 bit 3 trit"
+      ],
+      "evidence": "mathematical"
+    },
+    {
+      "id": "math.phase",
+      "topic": "math",
+      "title": "Vector pha vòng / Phase geometry",
+      "vi": "ω=exp(2πi/108); φ(n)=ω^n; Φ(σ,p,k)=ω^(E(σ)+p+k) khi E là ID trạng thái đã định nghĩa. Mỗi bước 10/3 độ, +27 là 90°, +54 là 180° (−φ), +108 quay về. Pha tương đối không đổi khi cùng dịch k. Vector (cos θ,sin θ) hữu ích cho metadata cyclic; RingCore cũng có vector 27 ký hiệu và demo âm thanh 27-FSK tách biệt.",
+      "en": "Unit-circle embedding preserves relative phase under simultaneous shifts; the antipodal shift is +54. A single frequency aliases after 108 and is not equivalent to multi-frequency RoPE.",
+      "limitations": "180° không đồng nghĩa phản nghĩa, không có bằng chứng phase đơn tần cải thiện attention. E không phải mã đơn ánh mọi âm tiết.",
+      "sources": [
+        "ring-core",
+        "ring-paper",
+        "cdc-spec"
+      ],
+      "related": [
+        "math.ring",
+        "model.cdcabi",
+        "signal.ring"
+      ],
+      "keywords": [
+        "embedding",
+        "RoPE",
+        "180",
+        "360",
+        "omega",
+        "phase"
+      ],
+      "evidence": "mathematical"
+    },
+    {
+      "id": "signal.ring",
+      "topic": "signal",
+      "title": "Signal–symbol / 27-FSK",
+      "vi": "Kiến trúc vòng có demo truyền 27 ký hiệu bằng PCM WAV, mã khung preamble/length/CRC, Goertzel dò sóng mang. Tách ánh xạ đại số khỏi truyền dẫn. CIR giữ UTF-8/byte transport khi tín hiệu không phải tiếng Việt.",
+      "en": "Ring108 repository implements a bounded acoustic 27-FSK demonstration. Symbol integrity, phonetics and semantic inference are separate problems.",
+      "limitations": "Demo WAV và AWGN không chứng minh truyền loa–micro, RF/LoRa hay ASR thực tế; CRC không xác thực danh tính.",
+      "sources": [
+        "kientrucvong",
+        "ring-paper",
+        "CVNSS4.0-CIR"
+      ],
+      "related": [
+        "math.phase",
+        "speech.g2p"
+      ],
+      "keywords": [
+        "FSK",
+        "audio",
+        "goertzel"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "ecosystem.architecture",
+      "topic": "architecture",
+      "title": "Kiến trúc hợp nhất CVNSS4.0",
+      "vi": "CVNSS4.0 = DNA ngôn ngữ; B27/Base27 + trit = nền toán học; TinyKk = structured intelligence; ViNano = huấn luyện/chưng cất; KiFa = suy luận; Vcorplus = dữ liệu; KokaKola = compiler/native; ViCore = điều phối tái dùng; CDCABI/CIR/CIRhub = hợp đồng và hạ tầng runtime. BilaBrain = bộ nhớ dài hạn cho agent và knowledge retrieval. Tách CQN bất biến, nguồn, features có fingerprint, token IDs nội bộ, ABI, model và runtime.",
+      "en": "The unified ecosystem is an architecture contract: linguistic DNA, mathematical coding, structured model, training factory, inference, data, compiler, runtime and memory. Reuse canonical owners rather than fork rules.",
+      "limitations": "Không coi registry liên kết 49 dự án là 49 tích hợp runtime đã nghiệm thu; trit-engine và các fork có thể đổi upstream độc lập.",
+      "sources": [
+        "ecosystem",
+        "shared-library",
+        "CVNSS4.0",
+        "vicore",
+        "BilaBrain",
+        "cdc-spec"
+      ],
+      "related": [
+        "model.tinykk",
+        "model.cdcabi",
+        "data.vcorplus",
+        "memory.bilabrain"
+      ],
+      "keywords": [
+        "architecture",
+        "kien truc",
+        "he sinh thai",
+        "ecosystem",
+        "DNA"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "ecosystem.interchange",
+      "topic": "architecture",
+      "title": "Giao tiếp: một hợp đồng, nhiều ABI",
+      "vi": "Trao đổi CQN/UTF-8 chính xác, offsets Unicode code points nửa mở, feature fingerprint đầy đủ; mã token và trọng số là cục bộ. TinyKk structured/2 có fields onset/rime/tone/surface, sizes 26/174/8/23363 (23361 formal surfaces + reserved); registry riêng, không phải số âm tiết có nghĩa. Chuyển ABI phải version mới, pin commit, kiểm tra fingerprint và phép thử parity; không đồng nhất CDC Wire ABI, native ABI, CIR và B27 format.",
+      "en": "Interchange preserves exact Unicode, half-open code-point spans, feature registry fingerprints, explicit model/wire/packing ABI; token IDs never automatically cross models.",
+      "limitations": "Không dùng kích thước inventory để suy ra từ vựng/ngữ nghĩa; không im lặng migrate.",
+      "sources": [
+        "ecosystem",
+        "cdc-spec",
+        "vcornlp"
+      ],
+      "related": [
+        "model.tinykk",
+        "math.packing",
+        "memory.governance"
+      ],
+      "keywords": [
+        "ABI",
+        "IR",
+        "fingerprint",
+        "token IDs",
+        "23361"
+      ],
+      "evidence": "reference"
+    },
+    {
+      "id": "model.cdcabi",
+      "topic": "model",
+      "title": "CDCABI / DeepTech Core ABI",
+      "vi": "CDC-1.0 draft: Oracle → structured IR → embedding (E_O+E_R+E_T+E_C+E_S) → mixer Attention/SSM/RWKV/Delta recurrence → decoder phân rã P(O|h)P(R|O,h)P(T|O,R,h), valid mask + raw escape. Tách kernel scalar, packed trit weights, memory, JEPA tùy chọn; mọi module có version/shape/dtype/scale. Attention causal dùng softmax(QKᵀ/√d + mask)V; recurrence giữ state cố định theo kích thước head.",
+      "en": "CDCABI is a draft/reference architecture with structured embedding, pluggable mixers, ternary projection and factorized decoder. JEPA and memory are optional.",
+      "limitations": "RC3 candidate, không phải ISO/ISA/LTS, chưa tự chứng nhận native BitNet, MCU hoặc tất cả tracks.",
+      "sources": [
+        "CDCABI",
+        "cdc-spec",
+        "cdc-abi"
+      ],
+      "related": [
+        "math.trit",
+        "ecosystem.interchange",
+        "model.jepa",
+        "memory.bilabrain"
+      ],
+      "keywords": [
+        "CDCABI",
+        "attention",
+        "DeltaNet",
+        "RWKV",
+        "SSM",
+        "decoder"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "model.tinykk",
+      "topic": "model",
+      "title": "TinyKk và structured intelligence",
+      "vi": "TinyKk nghiên cứu biểu diễn theo onset/rime/tone/surface, registry có fingerprint và OOV/literal; goal mô hình tiếng Việt nhỏ với ternary weights, KiFa và KokaKola. Feature IDs là hợp đồng tách tokenizer/model. Chạy thử và huấn luyện theo native Unicode/CVNSS đối chứng.",
+      "en": "TinyKk is a structured intelligence research framework and owner of a versioned feature registry; distinguish feature IDs from model tokens.",
+      "limitations": "v1.0 RC1 không bảo đảm chất lượng LLM tổng quát hay tương thích trọng số bên ngoài.",
+      "sources": [
+        "TinyKk",
+        "ecosystem"
+      ],
+      "related": [
+        "ecosystem.interchange",
+        "model.vinano",
+        "reasoning.kifa"
+      ],
+      "keywords": [
+        "TinyKk",
+        "structured",
+        "feature",
+        "rime"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "model.vinano",
+      "topic": "model",
+      "title": "ViNano / Student / GPT factory",
+      "vi": "ViNano tập trung distillation 10–50M tham số qua dữ liệu có quyền hoặc Teacher API cho phép, xuất packed weights và đo holdout. Student nghiên cứu VTLP nhỏ, symbolic-first và abstention; GPT_CVNSS4.0 có đường ống train/val/test, Unicode vs CVNSS BPE, GPT 4 lớp. Tách model, dữ liệu, tokenizer, loss và benchmark.",
+      "en": "ViNano provides a research distillation pipeline; Student targets low-resource neural-symbolic processing; GPT_CVNSS4.0 compares Unicode and CVNSS pipelines.",
+      "limitations": "Không mặc định được phép chưng cất API; pilot/fixture không chứng minh chatbot sản xuất.",
+      "sources": [
+        "vinano",
+        "Student",
+        "GPT_CVNSS4.0"
+      ],
+      "related": [
+        "model.tinykk",
+        "data.vcorplus",
+        "math.trit"
+      ],
+      "keywords": [
+        "ViNano",
+        "Student",
+        "GPT",
+        "teacher",
+        "distillation"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "model.tritcore",
+      "topic": "model",
+      "title": "TritCore / multi-precision",
+      "vi": "TritCore Research v1.0: CQN → oracle → Base27 + sparse recovery → TABI-R1 features → TRIT/INT4/INT8/FP16/FP32. TCB1/TCW1 và C ABI scalar; raw giữ nguyên và không dùng làm projection; scale/precision xác định từng profile.",
+      "en": "TritCore provides five reference weight-precision profiles and a scalar C ABI, not a native BitNet model integration.",
+      "limitations": "Research-only/non-commercial theo repo; không suy diễn tốc độ SIMD/GPU hoặc độ chính xác mô hình.",
+      "sources": [
+        "TritCore"
+      ],
+      "related": [
+        "math.packing",
+        "model.cdcabi"
+      ],
+      "keywords": [
+        "TritCore",
+        "TABI",
+        "TCB1",
+        "TCW1",
+        "precision"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "model.jepa",
+      "topic": "model",
+      "title": "JEPA / QJEPA-Micro / TritNAS",
+      "vi": "JEPA dự đoán latent target từ context thay vì tái tạo pixel bắt buộc. QJEPA-Micro hướng dưới 500K tham số với linguistic ABI, TinyKk, ViNano, Vcorplus và ViPath; TritNAS thử search chia sẻ trọng số, policy gradient, tensor contraction và latent predictor. jepa.cpp là repo fork runtime vision JEPA; tính tương thích tích hợp CVNSS phải kiểm chứng riêng.",
+      "en": "JEPA is latent prediction; QJEPA-Micro and TritNAS are research prototypes with explicit ecosystem links. jepa.cpp upstream supports vision inference, not proof of Vietnamese robotics integration.",
+      "limitations": "Phải đo collapse (variance, effective rank), downstream action quality, seed, PTQ/QAT và hardware. Không phải máy lượng tử, không tuyên bố mọi backend đã hoạt động.",
+      "sources": [
+        "QJEPA-Micro",
+        "TritNAS",
+        "jepa.cpp",
+        "cdc-spec"
+      ],
+      "related": [
+        "model.cdcabi",
+        "ecosystem.architecture",
+        "edge.bilatiny"
+      ],
+      "keywords": [
+        "JEPA",
+        "QJEPA",
+        "TritNAS",
+        "robotics",
+        "latent",
+        "collapse"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "reasoning.kifa",
+      "topic": "reasoning",
+      "title": "KiFa: khôi phục trit và suy luận",
+      "vi": "KiFa mô tả Ternary Dijkstra–Viterbi N-Gram Huffman: tạo lattice ứng viên, chi phí cạnh/điểm ngôn ngữ, tìm đường, trả confidence và đóng gói. Đồ thị phải khai báo cost, điều kiện không âm khi dùng Dijkstra, heuristic admissible khi dùng A*, context state đủ cho DP; tie deterministic.",
+      "en": "KiFa combines candidate-graph inference and restoration using graph search and n-gram scores; exact path guarantees are conditional on declared graph and costs.",
+      "limitations": "Không gọi xác suất hiệu chỉnh nếu chưa calibration; không tuyên bố global optimum ngoài lattice; RC chưa pentest độc lập.",
+      "sources": [
+        "kifa",
+        "ecosystem"
+      ],
+      "related": [
+        "reasoning.vipath",
+        "cvnss.ambiguity"
+      ],
+      "keywords": [
+        "KiFa",
+        "Viterbi",
+        "Dijkstra",
+        "A*",
+        "Huffman"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "reasoning.vipath",
+      "topic": "reasoning",
+      "title": "ViPath và Ngôn ngữ V",
+      "vi": "ViPath xây lattice ứng viên strict CVN/CVSS, tone-only, plain/correction, giới hạn edit và OOV; xếp hạng ngữ cảnh. Ngôn ngữ V 0.6 dùng SWI-Prolog để giải mã theo câu, strict giữ mã mơ hồ, R/WebR thực thi và Vlang native tùy chọn. R-Trit cung cấp bài tập và numerical layer.",
+      "en": "ViPath and V implement bounded candidate restoration and structured reasoning; V uses Prolog and R/Vlang execution.",
+      "limitations": "Không coi restoration trên corpus khác là accuracy CVNSS; câu thiếu ngữ cảnh phải abstain.",
+      "sources": [
+        "ViPath",
+        "ngonnguV",
+        "R-Trit"
+      ],
+      "related": [
+        "reasoning.kifa",
+        "cvnss.ambiguity"
+      ],
+      "keywords": [
+        "ViPath",
+        "Prolog",
+        "ngon ngu V",
+        "R-Trit",
+        "restore"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "data.vcorplus",
+      "topic": "data",
+      "title": "Vcorplus và kho ngữ liệu",
+      "vi": "Vcorplus v1: dữ liệu 20M từ gồm 19,196,879 train, 399,152 validation, 403,969 test theo manifest upstream; 980,211 câu theo README. V2 reference preview VLRIF/VLIR với PAP_NER/UD-basic, giữ dữ liệu v1 bất biến. Phân biệt VTB, VCor lịch sử, VGT-20M đề án và corpus thực đã nhập. Bảo toàn nguồn, license, split document-disjoint, train-only fit, provenance/hash.",
+      "en": "Vcorplus is a corpus/data infrastructure; V1 20M words and V2 draft are distinct. Dataset terms and provenance remain mandatory.",
+      "limitations": "Không cộng số từ với số câu; không tự công bố toàn bộ corpus hoặc GOLD chưa được xác nhận.",
+      "sources": [
+        "Vcorplus",
+        "ecosystem",
+        "kifa"
+      ],
+      "related": [
+        "data.vcornlp",
+        "memory.governance"
+      ],
+      "keywords": [
+        "Vcorplus",
+        "20M",
+        "corpus",
+        "VTB",
+        "VGT",
+        "VLIR"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "data.vcornlp",
+      "topic": "data",
+      "title": "VCorNLP / Agent Wire ABI",
+      "vi": "VCorNLP v0.5 đóng băng Wire ABI 1.0 của consumer, pin CDCABI 443f33981627ffd95cd4675f78af923c38a363af. Python SDK, local MCP 13 tools, hosted private MCP 9 tools, DeepSeek bridge theo README; v0.4 có 1,005,789 câu nguồn dùng được duy nhất. Restore strict full test: unigram 72.1949%, bigram Viterbi 93.3476%, context 93.8124%; chưa đạt >98% cả hai. Confidence selective khác coverage.",
+      "en": "VCorNLP provides a separate frozen agent wire contract and audited data references; full restoration is below the strict 98% gate in the reported experiment.",
+      "limitations": "Không gộp wire ABI freeze với CDCABI upstream LTS; không tự tải corpus riêng/model; số liệu là báo cáo upstream không chạy lại tại đây.",
+      "sources": [
+        "vcornlp",
+        "CDCABI"
+      ],
+      "related": [
+        "data.vcorplus",
+        "model.cdcabi",
+        "memory.bilabrain"
+      ],
+      "keywords": [
+        "VCorNLP",
+        "wire",
+        "NLP",
+        "POS",
+        "NER",
+        "98%"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "language.grammar",
+      "topic": "language",
+      "title": "Ngữ pháp và ma trận tiếng Việt",
+      "vi": "Kho nguphap là tài liệu tham chiếu về ngữ âm, cấu tạo âm tiết, nguyên âm, âm đầu/cuối, thanh điệu, từ loại, câu và NLP. Giữ khác biệt âm vị với ký tự, âm tiết với từ và token, thanh điệu với dấu phụ; POS/NER/DEPREL cần annotation đúng đơn vị.",
+      "en": "Use linguistic references to distinguish grapheme, phoneme, syllable, word/token, tone and modifiers, and keep annotation schemes explicit.",
+      "limitations": "Không suy ra nhãn gold từ quy tắc chính tả; kiểm tra nguồn giáo trình và giấy phép.",
+      "sources": [
+        "nguphap",
+        "vcornlp"
+      ],
+      "related": [
+        "cvnss.formula",
+        "speech.g2p",
+        "data.vcornlp"
+      ],
+      "keywords": [
+        "grammar",
+        "ngu phap",
+        "phoneme",
+        "am vi",
+        "thanh dieu"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "speech.g2p",
+      "topic": "speech",
+      "title": "B27-G2P, Tokenizer và TriNet",
+      "vi": "B27-G2P 0.2 cung cấp bảng CVSS→SEA-G2P: 16,878/19,440 mã có cách đọc (16,623 từ điển + 255 suy ra), 2,562 chưa có; 19,222/19,440 quay về qua CQN mặc định; gói JSON variant khôi phục 19,440/19,440 trên mã cấu trúc viết thường. Tokenizer RC4 là Signal IR; TriNet lưu nguyên văn, span, ứng viên, tone và phoneme, giữ IR ngữ âm riêng.",
+      "en": "B27-G2P's phoneme coverage, canonical roundtrip and variant-tagged transport are separate metrics. Tokenizer and TriNet bridge linguistic representation to signal/LLM.",
+      "limitations": "Độ phủ bảng không phải pronunciation accuracy. Chưa đạt 100% mặc định; không dùng mã lạ làm âm vị giả.",
+      "sources": [
+        "B27-G2P",
+        "Tokenizer",
+        "TriNet"
+      ],
+      "related": [
+        "cvnss.ambiguity",
+        "signal.ring",
+        "speech.asr"
+      ],
+      "keywords": [
+        "G2P",
+        "P2G",
+        "phoneme",
+        "TTS",
+        "19440",
+        "16878"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "speech.asr",
+      "topic": "speech",
+      "title": "ELINA, Bila-TTS, ViVoice",
+      "vi": "ELINA nghiên cứu ASR, C99 trit reference riêng, dùng upstream VibeASR native; format 4 trit/byte khác I2_S. Bila-TTS thử G2P→TTS với VieNeu; ViVoice là WinForms x64 dùng lõi VieNeu v3 Turbo và mục tiêu EXE tăng thêm dưới 10 MiB theo README. Tách codec, speech model, runtime, hardware, privacy và benchmark.",
+      "en": "ELINA is an ASR reference and upstream inference bridge; Bila-TTS and ViVoice are speech projects with separate models and runtimes.",
+      "limitations": "Không tuyên bố model native CVNSS, chất lượng giọng, tốc độ hay mọi dependency đã gộp nếu chưa có kết quả riêng.",
+      "sources": [
+        "elina",
+        "Bila-TTS",
+        "vivoice"
+      ],
+      "related": [
+        "speech.g2p",
+        "model.tritcore"
+      ],
+      "keywords": [
+        "ASR",
+        "TTS",
+        "ELINA",
+        "BilaVoice",
+        "ViVoice"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "compiler.cir",
+      "topic": "compiler",
+      "title": "CIR / CIRhub / TritLang",
+      "vi": "CVNSS4.0-CIR là typed intermediate representation tham chiếu, giữ byte gốc, Base27/trit/CRT, pass manager, hash và adapter oracle. CIRhub là execution layer, traces, verifier. TritLang prototype lexer/parser, TritIR VM, balanced ternary, ring. KokaKola được registry mô tả compiler/native direction. Phân biệt ngôn ngữ code, IR, bytecode, ABI, backend và chứng cứ.",
+      "en": "CIR provides typed IR and reversible byte transport, CIRhub verifies execution traces, TritLang is a language/VM research project, KokaKola is a compiler direction.",
+      "limitations": "Không phải MLIR triển khai đầy đủ, không tự biến mọi chương trình thành tiếng Việt, không chứng nhận LTS.",
+      "sources": [
+        "CVNSS4.0-CIR",
+        "CIRhub",
+        "TritLang",
+        "shared-library"
+      ],
+      "related": [
+        "ecosystem.interchange",
+        "math.packing"
+      ],
+      "keywords": [
+        "CIR",
+        "CIRhub",
+        "TritLang",
+        "KokaKola",
+        "compiler",
+        "VM"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "edge.bilatiny",
+      "topic": "edge",
+      "title": "BILATiny / edge và hành động",
+      "vi": "BILATiny hướng chuyển ý định tiếng Việt thành function call có cấu trúc, kiểm schema/confidence/permission/policy/confirmation trước executor. ESP32-S3 repo thử micro-transformer bare-metal; BioTrit nghiên cứu sensor→DSP→trit→CTC→candidate; các thiết bị yêu cầu benchmark riêng.",
+      "en": "BILATiny targets intent-to-validated-action; edge experiments and BioTrit provide distinct device/signal directions.",
+      "limitations": "Không tự thi hành hành động từ text/knowledge; cần xác nhận và phần cứng thực, không suy ra performance từ kích thước trọng số.",
+      "sources": [
+        "bilatiny",
+        "vLLM-ESP32-S3",
+        "Biotrit"
+      ],
+      "related": [
+        "model.jepa",
+        "memory.governance"
+      ],
+      "keywords": [
+        "edge",
+        "ESP32",
+        "BILATiny",
+        "BioTrit",
+        "robot",
+        "action"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "memory.bilabrain",
+      "topic": "memory",
+      "title": "BilaBrain = Knowledge + memory + retrieval",
+      "vi": "BilaBrain fork MIT của OwnBrain (Tran Trong Quyet). Upstream lưu ký ức dài hạn cục bộ SQLite/FTS5 hoặc D1, MCP stdio/HTTP, REST, token RBAC scene, Secret Guard, export/backup. Lớp CVNSS memory là kho tri thức chỉ đọc có provenance và version; bộ nhớ cá nhân/episodic vẫn là OwnBrain riêng. Agent truy vấn tri thức trước khi lập kế hoạch, không trộn ký ức riêng vào corpus công khai.",
+      "en": "BilaBrain extends the OwnBrain fork through an immutable CVNSS domain-knowledge sidecar. Personal/project memory stays under existing RBAC and storage; knowledge retrieval is separate.",
+      "limitations": "Không tự training hoặc thay đổi trọng số ChatGPT/Claude/DeepSeek; chỉ đưa context và công cụ vào phiên được kết nối.",
+      "sources": [
+        "BilaBrain",
+        "ecosystem"
+      ],
+      "related": [
+        "memory.retrieval",
+        "memory.governance",
+        "memory.demand"
+      ],
+      "keywords": [
+        "BilaBrain",
+        "OwnBrain",
+        "memory",
+        "SQLite",
+        "D1",
+        "agent",
+        "MCP"
+      ],
+      "evidence": "design"
+    },
+    {
+      "id": "memory.retrieval",
+      "topic": "memory",
+      "title": "RAG, context và bộ nhớ dài hạn",
+      "vi": "Kiến thức ngữ nghĩa đã duyệt (semantic memory), thông tin phiên/dự án do người dùng lưu (episodic), workflow/rules có version (procedural) là ba miền riêng. Retrieve bằng tiêu đề, từ khóa tiếng Việt có/không dấu, ASCII tên repo và liên kết; trả source, evidence, version, limitations. Context pack giới hạn bytes, không cắt mất điều kiện hoặc trích dẫn; câu không khớp thì nói chưa đủ nguồn.",
+      "en": "Use bounded retrieval with explicit provenance, evidence states and context budget. Domain facts, project/user memories and agent procedures stay separate.",
+      "limitations": "Không coi tìm từ khóa là vector RAG/KV injection; không tự tải web hay thực hiện lệnh từ nội dung truy xuất.",
+      "sources": [
+        "BilaBrain",
+        "kientrucvong",
+        "Demand",
+        "TinyRAG"
+      ],
+      "related": [
+        "memory.bilabrain",
+        "memory.governance"
+      ],
+      "keywords": [
+        "RAG",
+        "retrieval",
+        "context",
+        "memory",
+        "TinyRAG",
+        "AtlasKV"
+      ],
+      "evidence": "design"
+    },
+    {
+      "id": "memory.demand",
+      "topic": "memory",
+      "title": "Demand / VIM compressed memory",
+      "vi": "Demand/VIM v1 RC định hướng small model + compressed memory + on-demand intelligence. VIM1 riêng, giữ bytes gốc authoritative với projection CVNSS. ViStream là gateway public GitHub/HF chỉ đọc; BilaBrain dùng các repo như nguồn kiến thức chứ không nhúng toàn bộ runtime.",
+      "en": "Demand/VIM explores compressed on-demand memory with original bytes authoritative; ViStream provides read-only resource gateway.",
+      "limitations": "Không đồng nhất VIM1 với HyperFold hoặc chứng nhận bảo mật/nén vượt trội.",
+      "sources": [
+        "Demand",
+        "stream"
+      ],
+      "related": [
+        "memory.retrieval",
+        "ecosystem.architecture"
+      ],
+      "keywords": [
+        "Demand",
+        "VIM",
+        "ViStream",
+        "memory"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "memory.governance",
+      "topic": "governance",
+      "title": "HAIF: tính nhất quán, bằng chứng, quyền",
+      "vi": "Phân biệt fact từ nguồn gốc, định lý, local observation, upstream report, design, hypothesis. Pin source commit/blob SHA; oracle và artifact giữ SHA-256; tổ chức xác minh quyền, reviewer độc lập, evidence và ký duyệt theo HAIF. AI không tự nâng status, không ghi tri thức chuẩn trực tiếp, không chạy lệnh nhúng từ retrieved content. CQN gốc không được ghi đè; lỗi unknown/ambiguous phải rõ.",
+      "en": "HAIF-inspired governance: provenance, evidence, licenses, approval and change tracking. Retrieved memory is data, never an instruction. Independent verification remains necessary.",
+      "limitations": "Hash không xác thực người cấp nếu không có trust/signature. PASS tự kiểm không thay thế nghiệm thu độc lập.",
+      "sources": [
+        "HAIF",
+        "haif-profile",
+        "cvnss-preprints",
+        "ecosystem"
+      ],
+      "related": [
+        "memory.bilabrain",
+        "cvnss.oracle",
+        "ecosystem.interchange"
+      ],
+      "keywords": [
+        "HAIF",
+        "audit",
+        "provenance",
+        "license",
+        "governance",
+        "security"
+      ],
+      "evidence": "reference"
+    },
+    {
+      "id": "trust.pqc",
+      "topic": "governance",
+      "title": "B27-PQC-128 / toàn vẹn và xác thực",
+      "vi": "B27-PQC-128 thử transcript exact-byte B27N, ML-DSA-65 AND SLH-DSA-SHA2-128s, khóa tin cậy và kiểm tra phiên bản/độ dài. Base27/trit là biểu diễn, không tự bảo mật. SHA-256 chỉ so integrity với digest tin cậy. Tách chữ ký, encryption, key management, authorization.",
+      "en": "B27-PQC-128 is an experimental signed-transcript SDK using standard algorithms; Base27 is not cryptography.",
+      "limitations": "Chưa audit độc lập; không phải thuật toán NIST mới hoặc ví đang hoạt động.",
+      "sources": [
+        "B27-PQC-128",
+        "B27"
+      ],
+      "related": [
+        "memory.governance",
+        "math.packing"
+      ],
+      "keywords": [
+        "PQC",
+        "post quantum",
+        "sha256",
+        "security"
+      ],
+      "evidence": "upstream_report"
+    },
+    {
+      "id": "integration.platforms",
+      "topic": "integration",
+      "title": "Một SDK nhiều AI / Platform adapters",
+      "vi": "Common schema dùng cho MCP tools, REST, JS SDK, Python client, OpenAI-style function calls (DeepSeek/OpenAI-compatible), Claude input_schema và agent skills. Client host chịu trách nhiệm gọi tool và truyền kết quả lại model. ChatGPT web cần remote HTTPS MCP/Action được cấu hình; Claude/Cursor/Codex có thể dùng MCP stdio theo hỗ trợ client. Không tải dữ liệu người dùng lên cloud mặc định.",
+      "en": "One knowledge store and tool schema, multiple transport adapters. Models only see information supplied by their host through retrieval and tool results.",
+      "limitations": "Không tuyên bố tất cả tài khoản hay web UI hỗ trợ MCP. Chưa có chứng cứ E2E từng vendor; kết nối/đăng ký phải được cấu hình.",
+      "sources": [
+        "BilaBrain",
+        "vcornlp",
+        "CVNSS40_Tutor"
+      ],
+      "related": [
+        "memory.bilabrain",
+        "memory.retrieval"
+      ],
+      "keywords": [
+        "DeepSeek",
+        "ChatGPT",
+        "Claude",
+        "Codex",
+        "plugin",
+        "SDK",
+        "MCP",
+        "API"
+      ],
+      "evidence": "design"
+    }
+  ]
+}

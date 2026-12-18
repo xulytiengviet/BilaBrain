@@ -1,0 +1,39 @@
+name: BilaBrain CVNSS Memory conformance
+on:
+  push:
+    paths:
+      - 'cvnss-memory/**'
+      - '.github/workflows/cvnss-memory.yml'
+  pull_request:
+    paths:
+      - 'cvnss-memory/**'
+      - '.github/workflows/cvnss-memory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      matrix:
+        node: [22, 24]
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: cvnss-memory
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm test
+      - run: python tests/python_smoke.py
+      - run: npm run generate
+      - run: git diff --exit-code -- plugins
+      - run: python scripts/build_cards.py
+      - run: git diff --exit-code -- data/cards.json
+      - run: node scripts/audit.mjs
+      # Public CI intentionally has no third-party authorized converter bytes.

@@ -1,0 +1,6 @@
+{
+  "mcpServers":{
+    "bilabrain-memory":{"command":"node","args":["/ABSOLUTE/PATH/BilaBrain/cvnss-memory/src/cli.mjs","mcp"]},
+    "ownbrain":{"command":"node","args":["/ABSOLUTE/PATH/BilaBrain/dist/cli/index.js","stdio"]}
+  }
+}

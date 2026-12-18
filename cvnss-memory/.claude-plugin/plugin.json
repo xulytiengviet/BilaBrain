@@ -1,0 +1,8 @@
+{
+  "name":"bilabrain-cvnss-memory",
+  "version":"0.1.0",
+  "description":"Read-only CVNSS4.0 knowledge with source pins, math profiles and optional authorised local oracle.",
+  "author":{"name":"Long Ngo"},
+  "repository":"https://github.com/xulytiengviet/BilaBrain",
+  "license":"MIT"
+}

@@ -1,0 +1,7 @@
+[mcp_servers.bilabrain-memory]
+command = "node"
+args = ["/ABSOLUTE/PATH/BilaBrain/cvnss-memory/src/cli.mjs", "mcp"]
+
+[mcp_servers.ownbrain]
+command = "node"
+args = ["/ABSOLUTE/PATH/BilaBrain/dist/cli/index.js", "stdio"]

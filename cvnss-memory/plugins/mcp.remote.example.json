@@ -1,0 +1,9 @@
+{
+  "mcpServers":{
+    "bilabrain-memory":{
+      "type":"http",
+      "url":"https://YOUR-OWNER-CONTROLLED-HOST/mcp",
+      "headers":{"Authorization":"Bearer YOUR_TOKEN_FROM_SECRET_STORE"}
+    }
+  }
+}

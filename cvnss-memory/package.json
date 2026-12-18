@@ -1,0 +1,40 @@
+{
+  "name": "@xulytiengviet/bilabrain-memory",
+  "version": "0.1.0",
+  "description": "Versioned, provenance-aware CVNSS4.0 knowledge for AI agents",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/core.mjs",
+    "./tools": "./src/tools.mjs",
+    "./sdk": "./src/client.mjs"
+  },
+  "bin": {
+    "bilabrain-memory": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "generate": "node scripts/generate.mjs",
+    "audit": "node scripts/audit.mjs",
+    "mcp": "node src/cli.mjs mcp",
+    "serve": "node src/cli.mjs serve"
+  },
+  "files": [
+    "src",
+    "data",
+    "plugins",
+    "python",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "skills",
+    ".claude-plugin",
+    ".mcp.json",
+    "NOTICE",
+    "scripts",
+    "tests"
+  ]
+}

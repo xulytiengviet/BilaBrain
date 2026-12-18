@@ -1,3 +1,20 @@
+# BilaBrain — CVNSS4.0 Agent Memory
+
+**BilaBrain CVNSS Memory v0.1.0** adds a read-only, versioned CVNSS4.0 knowledge sidecar to the MIT-licensed OwnBrain fork: 36 bilingual cards, 57 pinned Git documents, 49 ecosystem entries, 352 public repository discovery records, and 14 unified MCP/REST/function tools. Original OwnBrain personal memory, authentication and storage remain unchanged. [SDK, MCP, plugins and audit](cvnss-memory/README.md) · [Tiếng Việt](cvnss-memory/README.md).
+
+```sh
+cd cvnss-memory
+npm test
+node src/cli.mjs search "CVNSS4.0 Base27 CRT108"
+node src/cli.mjs mcp
+```
+
+No licensed converter or private memory is bundled. Use the documented authorized oracle if available. Cloud hosting and individual vendor connections require separate configuration.
+
+---
+
+## Upstream OwnBrain documentation (preserved)
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo.png" />

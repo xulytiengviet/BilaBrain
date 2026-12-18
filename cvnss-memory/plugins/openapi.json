@@ -1,0 +1,1081 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "BilaBrain CVNSS4.0 Memory",
+    "version": "0.1.0",
+    "description": "Read-only, provenance-aware knowledge. Configure your own HTTPS server before importing."
+  },
+  "servers": [
+    {
+      "url": "https://YOUR-OWNER-CONTROLLED-HOST"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "paths": {
+    "/v1/tools/cvnss_status": {
+      "post": {
+        "operationId": "cvnss_status",
+        "summary": "Version, integrity digests, catalog coverage and optional oracle status.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_bootstrap": {
+      "post": {
+        "operationId": "cvnss_bootstrap",
+        "summary": "Compact foundational context for a new AI/Agent session, with citations and limits.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "language": {
+                    "type": "string",
+                    "enum": [
+                      "vi",
+                      "en",
+                      "both"
+                    ],
+                    "description": "Language",
+                    "default": "vi"
+                  },
+                  "maxBytes": {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 50000,
+                    "default": 16000
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_search": {
+      "post": {
+        "operationId": "cvnss_search",
+        "summary": "Retrieve versioned Vietnamese/English knowledge cards; unknown topics return no match. Cite sources, retain limitations.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "maxLength": 512,
+                    "description": "Question or keywords",
+                    "minLength": 1
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20,
+                    "default": 6
+                  },
+                  "topic": {
+                    "type": "string",
+                    "enum": [
+                      "architecture",
+                      "compiler",
+                      "data",
+                      "edge",
+                      "governance",
+                      "integration",
+                      "language",
+                      "math",
+                      "memory",
+                      "model",
+                      "reasoning",
+                      "signal",
+                      "speech"
+                    ],
+                    "description": "Optional topic filter"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_get": {
+      "post": {
+        "operationId": "cvnss_get",
+        "summary": "Get an exact knowledge card ID, including its evidence and citations.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "maxLength": 96,
+                    "description": "Knowledge card ID",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_neighbors": {
+      "post": {
+        "operationId": "cvnss_neighbors",
+        "summary": "Follow related knowledge-card links.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "maxLength": 96,
+                    "description": "Knowledge card ID",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_context": {
+      "post": {
+        "operationId": "cvnss_context",
+        "summary": "Pack complete cited cards into a UTF-8 byte budget; bytes are not model tokens.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "maxLength": 512,
+                    "description": "Question",
+                    "minLength": 1
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 20,
+                    "default": 8
+                  },
+                  "maxBytes": {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 50000,
+                    "default": 10000
+                  },
+                  "language": {
+                    "type": "string",
+                    "enum": [
+                      "vi",
+                      "en",
+                      "both"
+                    ],
+                    "description": "Language",
+                    "default": "vi"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_repositories": {
+      "post": {
+        "operationId": "cvnss_repositories",
+        "summary": "Search ecosystem registry, pinned documents, or discovery-only repository inventory. Offset pagination.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "maxLength": 256,
+                    "description": "Repository or layer"
+                  },
+                  "scope": {
+                    "type": "string",
+                    "enum": [
+                      "registry",
+                      "reviewed",
+                      "discovery"
+                    ],
+                    "description": "Evidence scope",
+                    "default": "registry"
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 50,
+                    "default": 20
+                  },
+                  "offset": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100000,
+                    "default": 0
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_base27_encode": {
+      "post": {
+        "operationId": "cvnss_base27_encode",
+        "summary": "Encode one exact symbol in an explicitly named Base27 profile.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "symbol": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1
+                  },
+                  "profile": {
+                    "type": "string",
+                    "enum": [
+                      "cdc-msb-space-last",
+                      "ring-lsb-space-first"
+                    ],
+                    "description": "Required alphabet and digit order"
+                  }
+                },
+                "required": [
+                  "symbol",
+                  "profile"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_base27_decode": {
+      "post": {
+        "operationId": "cvnss_base27_decode",
+        "summary": "Decode three balanced trits in an explicitly named Base27 profile.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "trits": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items": {
+                      "type": "integer",
+                      "enum": [
+                        -1,
+                        0,
+                        1
+                      ]
+                    }
+                  },
+                  "profile": {
+                    "type": "string",
+                    "enum": [
+                      "cdc-msb-space-last",
+                      "ring-lsb-space-first"
+                    ],
+                    "description": "Required alphabet and digit order"
+                  }
+                },
+                "required": [
+                  "trits",
+                  "profile"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_ring108": {
+      "post": {
+        "operationId": "cvnss_ring108",
+        "summary": "Compute CRT residue, vowel lattice mask and cyclic phase; not a syllable codec.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "state": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 107
+                  },
+                  "p": {
+                    "type": "integer",
+                    "minimum": -1000000000,
+                    "maximum": 1000000000,
+                    "default": 0
+                  },
+                  "k": {
+                    "type": "integer",
+                    "minimum": -1000000000,
+                    "maximum": 1000000000,
+                    "default": 0
+                  }
+                },
+                "required": [
+                  "state"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_crt_join": {
+      "post": {
+        "operationId": "cvnss_crt_join",
+        "summary": "Reconstruct CRT108 state from mod4 and mod27 residues.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mod4": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "mod27": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 26
+                  }
+                },
+                "required": [
+                  "mod4",
+                  "mod27"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_oracle_audit": {
+      "post": {
+        "operationId": "cvnss_oracle_audit",
+        "summary": "Audit the exact locally authorized converter (fails closed if not configured).",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_convert": {
+      "post": {
+        "operationId": "cvnss_convert",
+        "summary": "Convert using the exact authorized oracle, not a learned model. Source mode required.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "maxLength": 4096,
+                    "description": "Input text",
+                    "minLength": 1
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "cqn",
+                      "cvn",
+                      "cvss"
+                    ],
+                    "description": "Source form"
+                  }
+                },
+                "required": [
+                  "text",
+                  "mode"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    },
+    "/v1/tools/cvnss_inspect": {
+      "post": {
+        "operationId": "cvnss_inspect",
+        "summary": "Inspect one CVN/CVSS token and all decoder candidates via authorized oracle.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "maxLength": 128,
+                    "description": "One token",
+                    "minLength": 1
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "cvn",
+                      "cvss"
+                    ],
+                    "description": "Source mode",
+                    "default": "cvss"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Versioned knowledge response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "tool": {
+                      "type": "string"
+                    },
+                    "knowledge_version": {
+                      "type": "string"
+                    },
+                    "knowledge_sha256": {
+                      "type": "string"
+                    },
+                    "data": {}
+                  },
+                  "required": [
+                    "ok",
+                    "tool",
+                    "knowledge_version",
+                    "data"
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Validation or tool error"
+          },
+          "401": {
+            "description": "Authentication required"
+          }
+        }
+      }
+    }
+  }
+}

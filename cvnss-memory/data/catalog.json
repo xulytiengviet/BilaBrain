@@ -1,0 +1,3439 @@
+{
+  "sources": {
+    "CVNSS4.0": {
+      "repo": "xulytiengviet/CVNSS4.0",
+      "commit": "622ef8808f172f91d38c30ea595000c26906188a",
+      "blob_sha": "15ec54eae05b0861da3603b55de2fe76741d2670",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/CVNSS4.0/blob/622ef8808f172f91d38c30ea595000c26906188a/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "B27": {
+      "repo": "xulytiengviet/B27",
+      "commit": "8965d7d287bcd1c4e1613bfc43576e53bed5bedc",
+      "blob_sha": "0f59069c7c6bfe40dced45594f40d38cea4f3a93",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/B27/blob/8965d7d287bcd1c4e1613bfc43576e53bed5bedc/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "kientrucvong": {
+      "repo": "xulytiengviet/kientrucvong",
+      "commit": "7ddaa72696f0a032593f3d796bfac44f85a53c4e",
+      "blob_sha": "14e83e5adbdbf8c1d3e64144526c08bc10ddfcf7",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/kientrucvong/blob/7ddaa72696f0a032593f3d796bfac44f85a53c4e/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "3trit": {
+      "repo": "xulytiengviet/3trit",
+      "commit": "2f39df7895c09d231a6073f26c1e29f6336a7233",
+      "blob_sha": "a93133276bb7cc84cd3ae638861845e45cf77df4",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/3trit/blob/2f39df7895c09d231a6073f26c1e29f6336a7233/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "thuyettamphan": {
+      "repo": "xulytiengviet/thuyettamphan",
+      "commit": "9c5fda011573e1acd0e74f97ce2de854116b07de",
+      "blob_sha": "63a0eb3e5f491a7b29a4d18183c29f6b7f678051",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/thuyettamphan/blob/9c5fda011573e1acd0e74f97ce2de854116b07de/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TinyKk": {
+      "repo": "xulytiengviet/TinyKk",
+      "commit": "0f6b998691527b4c30e11afcdd69ab308190648e",
+      "blob_sha": "e2444200534aef5de005b4d2e8396839778b489a",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/TinyKk/blob/0f6b998691527b4c30e11afcdd69ab308190648e/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "B27-G2P": {
+      "repo": "xulytiengviet/B27-G2P",
+      "commit": "41c727e6f26df0cf50de259ace1e0553fe2646f5",
+      "blob_sha": "d3e7a9f8c894cd621c914d96eb2df2e5c7baa2e6",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/B27-G2P/blob/41c727e6f26df0cf50de259ace1e0553fe2646f5/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TritCore": {
+      "repo": "xulytiengviet/TritCore",
+      "commit": "ef550b52d9542134415eac8ccf8a7634721f2855",
+      "blob_sha": "5d8dc931c19f2830dd8e9ccb797577acad06937d",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/TritCore/blob/ef550b52d9542134415eac8ccf8a7634721f2855/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "CDCABI": {
+      "repo": "xulytiengviet/CDCABI",
+      "commit": "bf98704ac436be91fb0a480ce205486d954d99d5",
+      "blob_sha": "a02852cf922e6eb22a167d85c983c68a8c9a6cc2",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/CDCABI/blob/bf98704ac436be91fb0a480ce205486d954d99d5/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vcornlp": {
+      "repo": "xulytiengviet/vcornlp",
+      "commit": "7444f4781694503f5dec91ee173e8e5401351525",
+      "blob_sha": "77c8cbbebcfe28e6f43087fb6791861949165ff1",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vcornlp/blob/7444f4781694503f5dec91ee173e8e5401351525/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ngonnguV": {
+      "repo": "xulytiengviet/ngonnguV",
+      "commit": "76516f3318208fa8ad5f56a84625cf75d1938543",
+      "blob_sha": "98e1483154910566bf997472f9c280cdf6aea676",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/ngonnguV/blob/76516f3318208fa8ad5f56a84625cf75d1938543/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "HAIF": {
+      "repo": "xulytiengviet/HAIF",
+      "commit": "8684e0ce36d5d527331d742af0995ba7ce892b0f",
+      "blob_sha": "961d739efb2c7fb13b2aad8db6a5708b8b82f019",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/HAIF/blob/8684e0ce36d5d527331d742af0995ba7ce892b0f/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Demand": {
+      "repo": "xulytiengviet/Demand",
+      "commit": "19088339a30f5e7b3f302b73ef928bedd30954db",
+      "blob_sha": "2a65537a48e0732fc1ad1d1bff43d56ef2df1b86",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Demand/blob/19088339a30f5e7b3f302b73ef928bedd30954db/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ViPath": {
+      "repo": "xulytiengviet/ViPath",
+      "commit": "ee48cc97013fa41b68631a99d3c2d65f073657fe",
+      "blob_sha": "e8f4b6212dff0500647ac9f3e34f55f993a39bbe",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/ViPath/blob/ee48cc97013fa41b68631a99d3c2d65f073657fe/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vLLM-ESP32-S3": {
+      "repo": "xulytiengviet/vLLM-ESP32-S3",
+      "commit": "32d2b43a0093ae82c91e5945d6c1d8e49225e20c",
+      "blob_sha": "15472c48601e0e255c606cda46b96c1262f8c94b",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vLLM-ESP32-S3/blob/32d2b43a0093ae82c91e5945d6c1d8e49225e20c/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "stream": {
+      "repo": "xulytiengviet/stream",
+      "commit": "f1749c93570068a2776966b6206cd348dcbc3162",
+      "blob_sha": "6d90a55eebf9a476e71bdc02e073649f2587df66",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/stream/blob/f1749c93570068a2776966b6206cd348dcbc3162/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "nguphap": {
+      "repo": "xulytiengviet/nguphap",
+      "commit": "fe99a2a048e9182ab4e0eef0d22d7dc715cdbe77",
+      "blob_sha": "2ed16c1d62581d5df2d5988f9408905cc0cc4ee3",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/nguphap/blob/fe99a2a048e9182ab4e0eef0d22d7dc715cdbe77/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "bilatiny": {
+      "repo": "xulytiengviet/bilatiny",
+      "commit": "cb4d1370db8e3878d5aee99c95b718f72c9c6832",
+      "blob_sha": "fa5ecdaad3e01e22cf167a3f9c337786da0bc9d4",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/bilatiny/blob/cb4d1370db8e3878d5aee99c95b718f72c9c6832/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vivoice": {
+      "repo": "xulytiengviet/vivoice",
+      "commit": "c908cf5835f123dbc792c1da2d94c91081c1cd2b",
+      "blob_sha": "b3b16e27a07d4d47e4ce932f3c672a1710502018",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vivoice/blob/c908cf5835f123dbc792c1da2d94c91081c1cd2b/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "CVNSS4.0-CIR": {
+      "repo": "xulytiengviet/CVNSS4.0-CIR",
+      "commit": "0cc8c0c447012461a30ae10910f986f9b4087446",
+      "blob_sha": "209b9cc6423e00ebeb1a7fe2e56459c662626f6c",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/CVNSS4.0-CIR/blob/0cc8c0c447012461a30ae10910f986f9b4087446/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "CIRhub": {
+      "repo": "xulytiengviet/CIRhub",
+      "commit": "3430a1d63f4ab95d93832a15b6990ed307e58f31",
+      "blob_sha": "8cea46e3115f9a6d4ec2adea25ad9006a67233b7",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/CIRhub/blob/3430a1d63f4ab95d93832a15b6990ed307e58f31/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Vcorplus": {
+      "repo": "xulytiengviet/Vcorplus",
+      "commit": "2ef9143d638cfe37521e3984d356a1a8cf7b27d9",
+      "blob_sha": "5a19197974dceeb22a57b0bbe13645b96c065858",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Vcorplus/blob/2ef9143d638cfe37521e3984d356a1a8cf7b27d9/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "kifa": {
+      "repo": "xulytiengviet/kifa",
+      "commit": "d53749ebaa7ff965e428b5f321b048fb72959b2f",
+      "blob_sha": "18ad94098458124a75f7522e15b93e23271c590f",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/kifa/blob/d53749ebaa7ff965e428b5f321b048fb72959b2f/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vinano": {
+      "repo": "xulytiengviet/vinano",
+      "commit": "e21cab62bd13acd5d6561795c8c8fad6beef3547",
+      "blob_sha": "7a57c30089c867789662646e9762801aafef813c",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vinano/blob/e21cab62bd13acd5d6561795c8c8fad6beef3547/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "GPT_CVNSS4.0": {
+      "repo": "xulytiengviet/GPT_CVNSS4.0",
+      "commit": "3dce9e35b0e6974e32d1944a951e6a0e6acba0ce",
+      "blob_sha": "716a1a16dc4de6833412cc9beddf547f1229b5ae",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/GPT_CVNSS4.0/blob/3dce9e35b0e6974e32d1944a951e6a0e6acba0ce/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Student": {
+      "repo": "xulytiengviet/Student",
+      "commit": "837ef5341e7a2d3f28835ab7cd8d1edeceb518b6",
+      "blob_sha": "5f03a9978028978164d332492ca4e39e68e77242",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Student/blob/837ef5341e7a2d3f28835ab7cd8d1edeceb518b6/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TritNAS": {
+      "repo": "xulytiengviet/TritNAS",
+      "commit": "f320807155ab19fdf59ade58e02e29104f5bd2f2",
+      "blob_sha": "5b0a283677477ae50fe9f69b40d34d905777f2c8",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/TritNAS/blob/f320807155ab19fdf59ade58e02e29104f5bd2f2/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "QJEPA-Micro": {
+      "repo": "xulytiengviet/QJEPA-Micro",
+      "commit": "7e8e796c765a3fe2e4207bced8e0f66d9cf59429",
+      "blob_sha": "bf7d1cae345059adb15d790ddb10682812250cfb",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/QJEPA-Micro/blob/7e8e796c765a3fe2e4207bced8e0f66d9cf59429/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "BaTrit": {
+      "repo": "xulytiengviet/BaTrit",
+      "commit": "a593116c4116d842a82d3c61549ea2700859f680",
+      "blob_sha": "fb5178f24eb73453b33d3a4695588515bd63b46e",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/BaTrit/blob/a593116c4116d842a82d3c61549ea2700859f680/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Tokenizer": {
+      "repo": "xulytiengviet/Tokenizer",
+      "commit": "636eadc6cbb74d6359ae5061d91d53e74481564b",
+      "blob_sha": "78de6dc2de351e76274006de9217950212d5b7ab",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Tokenizer/blob/636eadc6cbb74d6359ae5061d91d53e74481564b/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "BilabotSkill": {
+      "repo": "xulytiengviet/BilabotSkill",
+      "commit": "9cccbbda4dfcaaa36aabac1ae3a3c7e8bd8238bd",
+      "blob_sha": "411dd6adba86c546e12fe4a27d7c02e038c33719",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/BilabotSkill/blob/9cccbbda4dfcaaa36aabac1ae3a3c7e8bd8238bd/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vicore": {
+      "repo": "xulytiengviet/vicore",
+      "commit": "4d92cb3900cba771e18877ff030d97836b1f123b",
+      "blob_sha": "bf376b68c7e5003aedd0dd561cec339de4bd9fa6",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vicore/blob/4d92cb3900cba771e18877ff030d97836b1f123b/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Bila-TTS": {
+      "repo": "xulytiengviet/Bila-TTS",
+      "commit": "c74e0894112c4c018aeb8f48fd3a47631e432624",
+      "blob_sha": "8f5853619167ef719eff785a83a5754befc32b8e",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Bila-TTS/blob/c74e0894112c4c018aeb8f48fd3a47631e432624/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "elina": {
+      "repo": "xulytiengviet/elina",
+      "commit": "0c6510eefbd8c88db99dd3c8a8afc95d45debd87",
+      "blob_sha": "0194c3af30328c16575a9a299b88a7b36fa9c03b",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/elina/blob/0c6510eefbd8c88db99dd3c8a8afc95d45debd87/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "Biotrit": {
+      "repo": "xulytiengviet/Biotrit",
+      "commit": "31b0535677bfc7f439da7ec7e2c5a15895ce26f6",
+      "blob_sha": "76ec3a3712db6c70e3ea1af707ebe1ed0d2f9c9d",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/Biotrit/blob/31b0535677bfc7f439da7ec7e2c5a15895ce26f6/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TriNet": {
+      "repo": "xulytiengviet/TriNet",
+      "commit": "32163f19a5e5bd0cec27f4db77d1449fd1a2a7fb",
+      "blob_sha": "13b291b3bb8f30c61f6758c4e643e0975342b561",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/TriNet/blob/32163f19a5e5bd0cec27f4db77d1449fd1a2a7fb/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "B27-PQC-128": {
+      "repo": "xulytiengviet/B27-PQC-128",
+      "commit": "e98faac59816fa6c8194dffec5c6ba9fb5b96114",
+      "blob_sha": "1c9b0ba69ba5479ac2d7be7dc06d6402a0d9c1dd",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/B27-PQC-128/blob/e98faac59816fa6c8194dffec5c6ba9fb5b96114/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "R-Trit": {
+      "repo": "xulytiengviet/R-Trit",
+      "commit": "16cd4be7f2e5bbf2cab429ed6eecae58eeb20680",
+      "blob_sha": "80bc31122dadc8ccc27a13eebdb650fda9492bd2",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/R-Trit/blob/16cd4be7f2e5bbf2cab429ed6eecae58eeb20680/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vi.llm.asm": {
+      "repo": "xulytiengviet/vi.llm.asm",
+      "commit": "d43cb843d1730725c574ddeb2e9b4ebdffbdd8fc",
+      "blob_sha": "97652d98e781ef6a7c9fa4d9d665a11a8b6bad62",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vi.llm.asm/blob/d43cb843d1730725c574ddeb2e9b4ebdffbdd8fc/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "CVNSS40_Tutor": {
+      "repo": "xulytiengviet/CVNSS40_Tutor",
+      "commit": "0d4f9965b4c252e714c89eb040af439795b48a81",
+      "blob_sha": "340112876af62e49b8edf4a9f6fe7f659007eece",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/CVNSS40_Tutor/blob/0d4f9965b4c252e714c89eb040af439795b48a81/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "cvnss-preprints": {
+      "repo": "xulytiengviet/cvnss-preprints",
+      "commit": "0bff10452c3dcbcbaadc4236250f9fdccea0d5dd",
+      "blob_sha": "6213bfdca369ac8ae5c9966c5483024a12481b22",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/cvnss-preprints/blob/0bff10452c3dcbcbaadc4236250f9fdccea0d5dd/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ternary-eco": {
+      "repo": "xulytiengviet/ternary-eco",
+      "commit": "176bf731cbaef315d17d6df053f16ed0ef9b5f72",
+      "blob_sha": "48a92f79f04a8801ff07dc7cb92b7ba526a7f51a",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/ternary-eco/blob/176bf731cbaef315d17d6df053f16ed0ef9b5f72/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TinyRAG": {
+      "repo": "xulytiengviet/TinyRAG",
+      "commit": "61e3abc1fb09fbfb426cfc847c4c26c5e94bcaeb",
+      "blob_sha": "d6450e48d025df4dd71bdace0e8d8a59abc69b53",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/TinyRAG/blob/61e3abc1fb09fbfb426cfc847c4c26c5e94bcaeb/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "JEPA": {
+      "repo": "xulytiengviet/JEPA",
+      "commit": "72772cc21b923a5ab6537b09691553d93a050ae9",
+      "blob_sha": "d6d196652118d1ef68598267e66448f452f6f885",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/JEPA/blob/72772cc21b923a5ab6537b09691553d93a050ae9/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "jepa.cpp": {
+      "repo": "xulytiengviet/jepa.cpp",
+      "commit": "b44866e0f384b8816156427c8c20aae705574bad",
+      "blob_sha": "e6cd5ee6ecf1dc856ae9480957f779436e19c584",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/jepa.cpp/blob/b44866e0f384b8816156427c8c20aae705574bad/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "trit-engine": {
+      "repo": "xulytiengviet/trit-engine",
+      "commit": "76b3fbcdfc480c63872b09112ca9c45285e711a5",
+      "blob_sha": "190a87b08ea3a1ef764872ad4996316d9cc76037",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/trit-engine/blob/76b3fbcdfc480c63872b09112ca9c45285e711a5/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "vi-deepseek-harness": {
+      "repo": "xulytiengviet/vi-deepseek-harness",
+      "commit": "47f943859bef60e4160492346772ded9b24f765a",
+      "blob_sha": "8a4bd01332a23ce4144c661784bc549e0ba72d21",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/vi-deepseek-harness/blob/47f943859bef60e4160492346772ded9b24f765a/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "BilaBrain": {
+      "repo": "xulytiengviet/BilaBrain",
+      "commit": "83b7250ae78e10ef0a7380bc2a89f0a74290346d",
+      "blob_sha": "1f9cd41d5c27ed26280a8557fb539b52adc3c624",
+      "path": "README.md",
+      "url": "https://github.com/xulytiengviet/BilaBrain/blob/83b7250ae78e10ef0a7380bc2a89f0a74290346d/README.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ecosystem": {
+      "repo": "xulytiengviet/TinyKk",
+      "commit": "0f6b998691527b4c30e11afcdd69ab308190648e",
+      "blob_sha": "b9c379fd5eff8ff7526a27cefa3df75915017f93",
+      "path": "specs/unified-ecosystem.v1.json",
+      "url": "https://github.com/xulytiengviet/TinyKk/blob/0f6b998691527b4c30e11afcdd69ab308190648e/specs/unified-ecosystem.v1.json",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "shared-library": {
+      "repo": "xulytiengviet/TinyKk",
+      "commit": "0f6b998691527b4c30e11afcdd69ab308190648e",
+      "blob_sha": "997cfb2324d3e647d0c3c2088f6047ce51110577",
+      "path": "specs/shared-library.v1.json",
+      "url": "https://github.com/xulytiengviet/TinyKk/blob/0f6b998691527b4c30e11afcdd69ab308190648e/specs/shared-library.v1.json",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ring-paper": {
+      "repo": "xulytiengviet/kientrucvong",
+      "commit": "7ddaa72696f0a032593f3d796bfac44f85a53c4e",
+      "blob_sha": "d2be6fb453a75ce78e969497e3551901c7132173",
+      "path": "paper/preprint.md",
+      "url": "https://github.com/xulytiengviet/kientrucvong/blob/7ddaa72696f0a032593f3d796bfac44f85a53c4e/paper/preprint.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "ring-core": {
+      "repo": "xulytiengviet/kientrucvong",
+      "commit": "7ddaa72696f0a032593f3d796bfac44f85a53c4e",
+      "blob_sha": "bf3ab750ce857a854b326a50ab22b6674243f743",
+      "path": "src/core.js",
+      "url": "https://github.com/xulytiengviet/kientrucvong/blob/7ddaa72696f0a032593f3d796bfac44f85a53c4e/src/core.js",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "cvnss-site": {
+      "repo": "xulytiengviet/CVNSS4.0",
+      "commit": "622ef8808f172f91d38c30ea595000c26906188a",
+      "blob_sha": "d03a0ea2b73d8a9469655f890bebf05ee1000703",
+      "path": "index.html",
+      "url": "https://github.com/xulytiengviet/CVNSS4.0/blob/622ef8808f172f91d38c30ea595000c26906188a/index.html",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "cdc-spec": {
+      "repo": "xulytiengviet/CDCABI",
+      "commit": "bf98704ac436be91fb0a480ce205486d954d99d5",
+      "blob_sha": "0c43464b447b927dc607d6c3e2231dcd8b5d8536",
+      "path": "spec/CDC-1.0.md",
+      "url": "https://github.com/xulytiengviet/CDCABI/blob/bf98704ac436be91fb0a480ce205486d954d99d5/spec/CDC-1.0.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "cdc-abi": {
+      "repo": "xulytiengviet/CDCABI",
+      "commit": "bf98704ac436be91fb0a480ce205486d954d99d5",
+      "blob_sha": "6069f7157fbb6f517413e8721faf00ecf1b9ed18",
+      "path": "spec/ABI.md",
+      "url": "https://github.com/xulytiengviet/CDCABI/blob/bf98704ac436be91fb0a480ce205486d954d99d5/spec/ABI.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "haif-profile": {
+      "repo": "xulytiengviet/HAIF",
+      "commit": "8684e0ce36d5d527331d742af0995ba7ce892b0f",
+      "blob_sha": "183eb52e3698e378ffc9debd9bec4ac597895b75",
+      "path": "profiles/cvnss.json",
+      "url": "https://github.com/xulytiengviet/HAIF/blob/8684e0ce36d5d527331d742af0995ba7ce892b0f/profiles/cvnss.json",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "TritLang": {
+      "repo": "xulytiengviet/TritLang",
+      "commit": "ed6092d2f9c0592a3319d58be8d05b5c82511152",
+      "blob_sha": "c2594ff08e139644ec199cbf944f95b6e93cd412",
+      "path": "README.vi.md",
+      "url": "https://github.com/xulytiengviet/TritLang/blob/ed6092d2f9c0592a3319d58be8d05b5c82511152/README.vi.md",
+      "kind": "repository_document",
+      "checked": "2026-12-18"
+    },
+    "official-formula": {
+      "kind": "original_author_public_formula",
+      "url": "https://chuvietnhanh.sourceforge.net/TomGonCongThucCVNSS.htm",
+      "checked": "2026-12-18",
+      "note": "Public original rules; authoritative for orthography, mutable URL; not converter-specific patch."
+    },
+    "oracle-audit": {
+      "kind": "authorized_local_attachment",
+      "version": "5.0.0-audit-safe",
+      "sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+      "checked": "2026-12-18",
+      "note": "Executed locally; exact bytes not distributed. Public corroboration: CVNSS4.0 repository."
+    }
+  },
+  "registry": [
+    {
+      "repo": "CVNSS4.0",
+      "layer": "foundation",
+      "field": "DNA ngôn ngữ",
+      "bridge": "CQN ↔ CVN/CVSS; candidates",
+      "status": "audit-safe oracle",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "B27",
+      "layer": "foundation",
+      "field": "Codec / Base27",
+      "bridge": "UTF-8 / ký hiệu ↔ digit/trit",
+      "status": "codec reference",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "trit-engine",
+      "layer": "foundation",
+      "field": "Toán học tính toán",
+      "bridge": "digit/trit → kernel",
+      "status": "research backend",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "TinyKk",
+      "layer": "foundation",
+      "field": "Trí tuệ cấu trúc",
+      "bridge": "CQN → 4 feature IDs",
+      "status": "frozen ABI 2",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "vinano",
+      "layer": "model",
+      "field": "Huấn luyện / chưng cất",
+      "bridge": "feature rows → model sinh",
+      "status": "existing TinyKk adapter",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "kifa",
+      "layer": "inference",
+      "field": "Suy luận chuỗi",
+      "bridge": "candidate lattice → ranked paths",
+      "status": "existing lattice integration",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Vcorplus",
+      "layer": "data",
+      "field": "Ngữ liệu học",
+      "bridge": "licensed corpus → train/dev/test",
+      "status": "pinned corpus v1",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "kokakola",
+      "layer": "compiler",
+      "field": "Compiler native",
+      "bridge": "CVNSS syntax → Koka typed core",
+      "status": "KK v0.2 reference",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Tinytrit",
+      "layer": "foundation",
+      "field": "Tính toán tam phân / VSA",
+      "bridge": "trit → VSA / BitNet kernels",
+      "status": "Trinity upstream reference; adapter not verified",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "bilascript",
+      "layer": "compiler",
+      "field": "Ngôn ngữ lập trình",
+      "bridge": "CVNSS keywords → AST → JS",
+      "status": "v4 frontend; separate keyword IDs",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "vLLM-ESP32-S3",
+      "layer": "edge",
+      "field": "Microcontroller LLM",
+      "bridge": "exported tokens/weights → MCU inference",
+      "status": "device reference; separate model ABI",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "bila-g2p",
+      "layer": "speech",
+      "field": "Ngữ âm học",
+      "bridge": "CQN/CVSS → phoneme candidates",
+      "status": "middleware; SEA-G2P backend required",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "B27-G2P",
+      "layer": "speech",
+      "field": "Ngữ âm học native",
+      "bridge": "CVSS syllable → phoneme",
+      "status": "offline SDK; unknown explicit",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Tokenizer",
+      "layer": "linguistic",
+      "field": "NLP / signal IR",
+      "bridge": "syllable → token / phoneme IR",
+      "status": "separate token ABI",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Student",
+      "layer": "model",
+      "field": "TinyLLM",
+      "bridge": "tokens → neural scores",
+      "status": "legacy pinned baseline",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "TriNet",
+      "layer": "linguistic",
+      "field": "Biểu diễn âm tiết",
+      "bridge": "text → spans / candidate graph",
+      "status": "existing candidate graph",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "BilaKey_PC",
+      "layer": "application",
+      "field": "Bộ gõ Windows",
+      "bridge": "input sequence → CQN",
+      "status": "IME adapter candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Bilakey",
+      "layer": "application",
+      "field": "Bộ gõ",
+      "bridge": "input → CQN",
+      "status": "catalog candidate; README not audited",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "nhdl",
+      "layer": "compiler",
+      "field": "Mô tả phần cứng",
+      "bridge": "BilaScript subset → VHDL-2008",
+      "status": "GHDL reference; hardware unverified",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Biotrit",
+      "layer": "signal",
+      "field": "Tín hiệu sinh học",
+      "bridge": "DSP → trit → linguistic candidates",
+      "status": "research preview",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "B27-PQC-128",
+      "layer": "trust",
+      "field": "Mật mã hậu lượng tử",
+      "bridge": "exact bytes → signed transcript",
+      "status": "experimental; no independent audit",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "CVNSS4.0-CIR",
+      "layer": "compiler",
+      "field": "Biểu diễn trung gian",
+      "bridge": "UTF-8 / trit → typed IR",
+      "status": "research reference",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "CIRhub",
+      "layer": "compiler",
+      "field": "Hạ tầng thực thi",
+      "bridge": "IR / provenance → verified trace",
+      "status": "research reference",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "com",
+      "layer": "data",
+      "field": "Lõi dữ liệu Cơm / Vcorn",
+      "bridge": "licensed data → lexicon / features",
+      "status": "existing pinned federation adapter; CI unconfirmed",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Database",
+      "layer": "data",
+      "field": "Data foundation / speech GOLD",
+      "bridge": "provenance → dataset manifests",
+      "status": "research preview",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Bila-TTS",
+      "layer": "speech",
+      "field": "Tổng hợp tiếng nói",
+      "bridge": "phoneme / text → audio",
+      "status": "speech adapter candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "vinkey",
+      "layer": "application",
+      "field": "Bộ gõ cá nhân hóa",
+      "bridge": "input + lexicon → candidates",
+      "status": "personalized overlay candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "homeai",
+      "layer": "edge",
+      "field": "AI gia dụng",
+      "bridge": "Vietnamese commands → local intent",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "vi.llm.asm",
+      "layer": "edge",
+      "field": "Bare-metal LLM",
+      "bridge": "token → assembly inference",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "GPT_CVNSS4.0",
+      "layer": "model",
+      "field": "Teacher / LLM",
+      "bridge": "text → teacher responses",
+      "status": "catalog candidate; rights and quality gate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "TinyLLM_Vietnamese",
+      "layer": "model",
+      "field": "TinyLLM",
+      "bridge": "corpus → small models",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "llmpdf",
+      "layer": "application",
+      "field": "Document AI",
+      "bridge": "document text → grounded answers",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "tritnet",
+      "layer": "foundation",
+      "field": "Ternary neural research",
+      "bridge": "trits → tensor computation",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "ternary-eco",
+      "layer": "foundation",
+      "field": "Ternary ecosystem",
+      "bridge": "trit tooling → reusable primitives",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Bila-llvm",
+      "layer": "compiler",
+      "field": "Compiler backend",
+      "bridge": "typed IR → native code",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "chukhongdau",
+      "layer": "linguistic",
+      "field": "Khôi phục dấu",
+      "bridge": "undotted text → candidate CQN",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "chuviettat",
+      "layer": "linguistic",
+      "field": "Từ điển viết tắt",
+      "bridge": "abbreviations → expansion candidates",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "speech2action",
+      "layer": "signal",
+      "field": "Speech / action",
+      "bridge": "speech intent → action representation",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "ViOCR",
+      "layer": "application",
+      "field": "OCR",
+      "bridge": "document image → Unicode text",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "VieNeu-TTS-Lite-ESP32-S3",
+      "layer": "edge",
+      "field": "Embedded speech",
+      "bridge": "text/phonemes → audio",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "VAI",
+      "layer": "model",
+      "field": "Phương pháp huấn luyện",
+      "bridge": "research recipe → experiments",
+      "status": "pinned reference",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "underthesea",
+      "layer": "linguistic",
+      "field": "NLP baseline",
+      "bridge": "CQN → segmentation / annotations",
+      "status": "upstream reference; catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "trit",
+      "layer": "foundation",
+      "field": "Tam phân",
+      "bridge": "trit primitives → adapters",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "3trit",
+      "layer": "foundation",
+      "field": "Tam phân",
+      "bridge": "ternary representation → adapters",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "morsetrit",
+      "layer": "signal",
+      "field": "Truyền tín hiệu",
+      "bridge": "symbol → ternary channel",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Rhythm",
+      "layer": "signal",
+      "field": "Tín hiệu / nhịp",
+      "bridge": "sequence → signal features",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "Semantic-to-Skill-Compiler-S2SC-",
+      "layer": "application",
+      "field": "Robotics / skill compiler",
+      "bridge": "intent → typed skill",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "freecode",
+      "layer": "application",
+      "field": "LLM gateway",
+      "bridge": "authorized model API → normalized responses",
+      "status": "catalog candidate",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    },
+    {
+      "repo": "vicore",
+      "layer": "application",
+      "field": "SDK / dịch vụ liên thông",
+      "bridge": "CQN/CVN/CVSS → envelope, candidates, frozen feature ABI; registry discovery",
+      "status": "local SDK and pinned feature bridge; CI pending",
+      "source": "shared-library",
+      "evidence": "upstream_registry_entry_not_local_certification"
+    }
+  ],
+  "inventory": [
+    {
+      "repo": "xulytiengviet/-PEFT",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/-PEFT",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/247aicoworker",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/247aicoworker",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/3Dudong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/3Dudong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/3trit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/3trit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/A23D",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/A23D",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ABI",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ABI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ABMGIS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ABMGIS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ABMWEBGIS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ABMWEBGIS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Actions",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Actions",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/AI-empowered-social-simulation",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/AI-empowered-social-simulation",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/AIS3",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/AIS3",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/aitele",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/aitele",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/aitruyen",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/aitruyen",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Anroi",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Anroi",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/any-auto",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/any-auto",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Arduinouno",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Arduinouno",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ARTEMIS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ARTEMIS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ARTEX",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ARTEX",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/audio.cpp",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/audio.cpp",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/auditor",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/auditor",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Auto-Company",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Auto-Company",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/awsome-vietnamese-nlp",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/awsome-vietnamese-nlp",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/B27",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/B27",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/B27-G2P",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/B27-G2P",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/B27-PQC-128",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/B27-PQC-128",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Baigiang_KHMT",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/Baigiang_KHMT",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/basemap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/basemap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BaTrit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BaTrit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bientapbando",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bientapbando",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bientapmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bientapmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bieudo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bieudo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bila-ed",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bila-ed",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bila-g2p",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bila-g2p",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bila-llvm",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bila-llvm",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bila-TTS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bila-TTS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bila.js.org",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/bila.js.org",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bilabot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bilabot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bilabot2",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bilabot2",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilabotSkill",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilabotSkill",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilaBrain",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilaBrain",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilacash",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/bilacash",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bilachat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bilachat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilaheretic",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/bilaheretic",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bilakey",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bilakey",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilaKey_PC",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilaKey_PC",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilaMail",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilaMail",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bilanet",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bilanet",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilaScan",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilaScan",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilascript",
+      "branch": "Babylscript1_7R2_BRANCH",
+      "url": "https://github.com/xulytiengviet/bilascript",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilatiny",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bilatiny",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BILATiny2.0",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BILATiny2.0",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilatree",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bilatree",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BilaTTS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BilaTTS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilavoice1.0.0",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bilavoice1.0.0",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/bilavoice2.0.0",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/bilavoice2.0.0",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Biotrit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Biotrit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bivalves",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bivalves",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Bonsai-demo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Bonsai-demo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BoxSpeech",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/BoxSpeech",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/BTCAddress",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/BTCAddress",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/butky",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/butky",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CapCap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CapCap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/carbon",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/carbon",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/cartogram",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/cartogram",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/caudo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/caudo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CDCABI",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CDCABI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chatnoibo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/chatnoibo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/checkj",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/checkj",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chukhongdau",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/chukhongdau",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chungcat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/chungcat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chungkhoa",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/chungkhoa",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chuvietco",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/chuvietco",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/chuviettat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/chuviettat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CIRhub",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CIRhub",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/citychain",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/citychain",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/clipmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/clipmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/cobot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/cobot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Cobot-OmArm-Zero",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Cobot-OmArm-Zero",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/coco",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/coco",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Coldcard-firmware",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/Coldcard-firmware",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/com",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/com",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ComfyUI",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/ComfyUI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CryptoDeepTools",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CryptoDeepTools",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CSS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CSS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/culaodat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/culaodat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CV",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CV",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/cvncor",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/cvncor",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/cvnss-bot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/cvnss-bot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/cvnss-preprints",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/cvnss-preprints",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CVNSS4.0",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CVNSS4.0",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CVNSS4.0-CIR",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CVNSS4.0-CIR",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CVNSS40_Tutor",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CVNSS40_Tutor",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/CyberGirl",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/CyberGirl",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/dainammap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/dainammap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Darwin",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Darwin",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Dashboardphone",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Dashboardphone",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Database",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Database",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/datri",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/datri",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/deepagents",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/deepagents",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/deer-flow",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/deer-flow",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Demand",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Demand",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/deploy-your-own-saas",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/deploy-your-own-saas",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Depth-Foundation-Model",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Depth-Foundation-Model",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/design-gis",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/design-gis",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/dichtruyen",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/dichtruyen",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/discourse",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/discourse",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/DN1N",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/DN1N",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Drive-by-Code",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Drive-by-Code",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/dronedata",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/dronedata",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/DroneSwarm",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/DroneSwarm",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/dynamicmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/dynamicmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Ecorobot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Ecorobot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/edumap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/edumap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/elina",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/elina",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/end2end",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/end2end",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/eyetracking",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/eyetracking",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/eyeview",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/eyeview",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/freecode",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/freecode",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/GEE",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/GEE",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/genpaper",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/genpaper",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/geochain",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/geochain",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/geojepa",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/geojepa",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/geoscale",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/geoscale",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Geth",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Geth",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/giaiphapkythuat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/giaiphapkythuat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/giaiphau",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/giaiphau",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/giaiphauhoc",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/giaiphauhoc",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/giaothong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/giaothong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/gis2026",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/gis2026",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/gisbot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/gisbot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/GISLib",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/GISLib",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/goIELTS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/goIELTS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/goNom",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/goNom",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/google-maps-scraper",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/google-maps-scraper",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/gotivi",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/gotivi",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/GPS-Tracker-using-the-Heltec-V4-and-REYAX-RYS352A-Multi-GNSS-Module.",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/GPS-Tracker-using-the-Heltec-V4-and-REYAX-RYS352A-Multi-GNSS-Module.",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/GPT_CVNSS4.0",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/GPT_CVNSS4.0",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/GPT-Live",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/GPT-Live",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/grabmaps",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/grabmaps",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/HAIF",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/HAIF",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Han-Nom-Font",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Han-Nom-Font",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/hauluongtu",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/hauluongtu",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/HAWK",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/HAWK",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/homeai",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/homeai",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/html2pdf",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/html2pdf",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/IDE",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/IDE",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/img23D",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/img23D",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/intrinsic-core",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/intrinsic-core",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/iOS-OCR-Server",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/iOS-OCR-Server",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/iphone-mirror-windows",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/iphone-mirror-windows",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/iris",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/iris",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/JEPA",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/JEPA",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/jepa.cpp",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/jepa.cpp",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kamikaze",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/kamikaze",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kientrucvong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/kientrucvong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kifa",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/kifa",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/KinhDich",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/KinhDich",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kinhteK38",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/kinhteK38",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kokakola",
+      "branch": "dev",
+      "url": "https://github.com/xulytiengviet/kokakola",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/kyhieu",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/kyhieu",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/langcare",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/langcare",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/lazarus",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/lazarus",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/LibPub",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/LibPub",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/linuxpdf",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/linuxpdf",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/llmpdf",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/llmpdf",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/LLMrosa",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/LLMrosa",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/loa-ting-ting",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/loa-ting-ting",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/logo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/logo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/lohong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/lohong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/longngo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/longngo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/longtieng",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/longtieng",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/LoRaWAN-Chipless",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/LoRaWAN-Chipless",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/luonggiac",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/luonggiac",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mahoa",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mahoa",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/maparchive",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/maparchive",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mapbasic",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mapbasic",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mapbasic2",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mapbasic2",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mapfly",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mapfly",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MapFX",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MapFX",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MapLayout",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MapLayout",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/maplive",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/maplive",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mapscript",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mapscript",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/maptrader",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/maptrader",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mapvision",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mapvision",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MarianMt-fine-tune-zh-vi-50m",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MarianMt-fine-tune-zh-vi-50m",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MDMini",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MDMini",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/mecung",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/mecung",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/metamong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/metamong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/metrogis",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/metrogis",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Moblink",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Moblink",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MoneyPrinterTurbo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MoneyPrinterTurbo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/morsetrit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/morsetrit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/motomap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/motomap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/MXH",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/MXH",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/nangluc",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/nangluc",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Nemotron-Personas-Vietnam",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Nemotron-Personas-Vietnam",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/NFCmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/NFCmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ngonnguV",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ngonnguV",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/nguam",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/nguam",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/nguphap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/nguphap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/nhdl",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/nhdl",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/NLP2026",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/NLP2026",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Nom",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Nom",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/nuoihau",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/nuoihau",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/open-code-review",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/open-code-review",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/OpenRFID",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/OpenRFID",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/OrionRobot",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/OrionRobot",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/OSINT",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/OSINT",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/paper",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/paper",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/pentest",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/pentest",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/phongcach",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/phongcach",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/public-apis",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/public-apis",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/pumptrade",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/pumptrade",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/py-xiaozhi-vi",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/py-xiaozhi-vi",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/pygeo",
+      "branch": "gh-pages",
+      "url": "https://github.com/xulytiengviet/pygeo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/QJEPA-Micro",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/QJEPA-Micro",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/QRtransfer",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/QRtransfer",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Quantmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Quantmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/R-Trit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/R-Trit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/radar",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/radar",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/RealMap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/RealMap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/RFID",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/RFID",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Rhythm",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Rhythm",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ROS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ROS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/rul",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/rul",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/safebaby",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/safebaby",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/safu",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/safu",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/sam-3d-body",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/sam-3d-body",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/sam3D",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/sam3D",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/sano-sach-noi",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/sano-sach-noi",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/satoshin",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/satoshin",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ScanOCR",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ScanOCR",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/seed",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/seed",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Semantic-to-Skill-Compiler-S2SC-",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Semantic-to-Skill-Compiler-S2SC-",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/sendfile",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/sendfile",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Server",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Server",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/shippermap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/shippermap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/SkillAI",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/SkillAI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/SLAMGIS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/SLAMGIS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/SmartAudit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/SmartAudit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/solamap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/solamap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/speech2action",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/speech2action",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/StackMap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/StackMap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Stellar",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Stellar",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/stream",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/stream",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Student",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Student",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/swarm-AI",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/swarm-AI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/system_prompts_leaks",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/system_prompts_leaks",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/taitao3D",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/taitao3D",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/taxmap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/taxmap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/teardown",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/teardown",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/telechecker",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/telechecker",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ternary-eco",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ternary-eco",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/themeweb",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/themeweb",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/thuattoanlong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/thuattoanlong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/thuyettamphan",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/thuyettamphan",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tiengioi",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tiengioi",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tiktok-live-temple-rpc",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tiktok-live-temple-rpc",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tinhocmoitruong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tinhocmoitruong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TinyKk",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TinyKk",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TinyLLM_Vietnamese",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TinyLLM_Vietnamese",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Tinypaper",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Tinypaper",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TinyRAG",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TinyRAG",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Tinytrit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Tinytrit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tocngo",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tocngo",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/token",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/token",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Tokenizer",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Tokenizer",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tomtat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tomtat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/toolcheck",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/toolcheck",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/toolgis",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/toolgis",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/torcas",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/torcas",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/translate",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/translate",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TriNet",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TriNet",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/trinhduyet",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/trinhduyet",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/trit",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/trit",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/trit-engine",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/trit-engine",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tritcoin",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tritcoin",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TritCore",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TritCore",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tritlang",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tritlang",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TritNAS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TritNAS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/tritnet",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/tritnet",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/TT16",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/TT16",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/twin",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/twin",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Twinaper",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Twinaper",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/underthesea",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/underthesea",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/USB2MiniServer",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/USB2MiniServer",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/UTXO",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/UTXO",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/V-",
+      "branch": "developer",
+      "url": "https://github.com/xulytiengviet/V-",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VAI",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VAI",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vcornlp",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vcornlp",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Vcorplus",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Vcorplus",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VFirmware",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VFirmware",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vfmgis",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vfmgis",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi_weekly",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/vi_weekly",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi-deepseek-harness",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/vi-deepseek-harness",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi-fabraix-nyx",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/vi-fabraix-nyx",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi-lidar",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vi-lidar",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi-microduck",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vi-microduck",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Vi-MonkeyOCRv2",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Vi-MonkeyOCRv2",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi-real2sim-eval",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/vi-real2sim-eval",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vi.llm.asm",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vi.llm.asm",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vicheck",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vicheck",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vicheck-grammar",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vicheck-grammar",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viCiteNet-",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/viCiteNet-",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vicore",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vicore",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViEbook",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/ViEbook",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VieNeu-TTS-Lite-ESP32-S3",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VieNeu-TTS-Lite-ESP32-S3",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vietc",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vietc",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vietcheck",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vietcheck",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vifirmware",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vifirmware",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vihashcat",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/vihashcat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viLLM",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/viLLM",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vimath",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vimath",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vinano",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vinano",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vinhlong",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vinhlong",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vinkey",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vinkey",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViOCR",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ViOCR",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viOpenResearcher",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/viOpenResearcher",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViOS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ViOS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vipath",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vipath",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vipickers",
+      "branch": "gh-pages",
+      "url": "https://github.com/xulytiengviet/vipickers",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viPixelRAG",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/viPixelRAG",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViPoC",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ViPoC",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vipocket-tts",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vipocket-tts",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViRustGIS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ViRustGIS",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viSCALE-Model",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/viSCALE-Model",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/visemes",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/visemes",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vistorm",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vistorm",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViStoryMaps",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/ViStoryMaps",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ViSVG",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ViSVG",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/viTypeGPU",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/viTypeGPU",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vivoice",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vivoice",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vLLM-ESP32-S3",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vLLM-ESP32-S3",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Vmapops",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Vmapops",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VN",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VN",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VNIKey",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VNIKey",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/VNview",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/VNview",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/voice",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/voice",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Voice2Action",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Voice2Action",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/voimap",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/voimap",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vPaint",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vPaint",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Vtracking",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/Vtracking",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/vynaro",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/vynaro",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/whisper.cpp",
+      "branch": "master",
+      "url": "https://github.com/xulytiengviet/whisper.cpp",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/Xnews",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/Xnews",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/xulytiengviet",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/xulytiengviet",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/xulyVFM",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/xulyVFM",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/xyflow",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/xyflow",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/yahoochat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/yahoochat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/youwee",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/youwee",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/zalochat",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/zalochat",
+      "archived": false,
+      "evidence": "discovery_only"
+    },
+    {
+      "repo": "xulytiengviet/ZETS",
+      "branch": "main",
+      "url": "https://github.com/xulytiengviet/ZETS",
+      "archived": false,
+      "evidence": "discovery_only"
+    }
+  ]
+}

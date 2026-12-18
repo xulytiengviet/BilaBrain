@@ -1,0 +1,467 @@
+[
+  {
+    "name": "cvnss_status",
+    "description": "Version, integrity digests, catalog coverage and optional oracle status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_bootstrap",
+    "description": "Compact foundational context for a new AI/Agent session, with citations and limits.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": [
+            "vi",
+            "en",
+            "both"
+          ],
+          "description": "Language",
+          "default": "vi"
+        },
+        "maxBytes": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 50000,
+          "default": 16000
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_search",
+    "description": "Retrieve versioned Vietnamese/English knowledge cards; unknown topics return no match. Cite sources, retain limitations.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 512,
+          "description": "Question or keywords",
+          "minLength": 1
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20,
+          "default": 6
+        },
+        "topic": {
+          "type": "string",
+          "enum": [
+            "architecture",
+            "compiler",
+            "data",
+            "edge",
+            "governance",
+            "integration",
+            "language",
+            "math",
+            "memory",
+            "model",
+            "reasoning",
+            "signal",
+            "speech"
+          ],
+          "description": "Optional topic filter"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_get",
+    "description": "Get an exact knowledge card ID, including its evidence and citations.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 96,
+          "description": "Knowledge card ID",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_neighbors",
+    "description": "Follow related knowledge-card links.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 96,
+          "description": "Knowledge card ID",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_context",
+    "description": "Pack complete cited cards into a UTF-8 byte budget; bytes are not model tokens.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 512,
+          "description": "Question",
+          "minLength": 1
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20,
+          "default": 8
+        },
+        "maxBytes": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 50000,
+          "default": 10000
+        },
+        "language": {
+          "type": "string",
+          "enum": [
+            "vi",
+            "en",
+            "both"
+          ],
+          "description": "Language",
+          "default": "vi"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_repositories",
+    "description": "Search ecosystem registry, pinned documents, or discovery-only repository inventory. Offset pagination.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 256,
+          "description": "Repository or layer"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "registry",
+            "reviewed",
+            "discovery"
+          ],
+          "description": "Evidence scope",
+          "default": "registry"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 20
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000,
+          "default": 0
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_base27_encode",
+    "description": "Encode one exact symbol in an explicitly named Base27 profile.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "symbol": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1
+        },
+        "profile": {
+          "type": "string",
+          "enum": [
+            "cdc-msb-space-last",
+            "ring-lsb-space-first"
+          ],
+          "description": "Required alphabet and digit order"
+        }
+      },
+      "required": [
+        "symbol",
+        "profile"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_base27_decode",
+    "description": "Decode three balanced trits in an explicitly named Base27 profile.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "trits": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "integer",
+            "enum": [
+              -1,
+              0,
+              1
+            ]
+          }
+        },
+        "profile": {
+          "type": "string",
+          "enum": [
+            "cdc-msb-space-last",
+            "ring-lsb-space-first"
+          ],
+          "description": "Required alphabet and digit order"
+        }
+      },
+      "required": [
+        "trits",
+        "profile"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_ring108",
+    "description": "Compute CRT residue, vowel lattice mask and cyclic phase; not a syllable codec.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 107
+        },
+        "p": {
+          "type": "integer",
+          "minimum": -1000000000,
+          "maximum": 1000000000,
+          "default": 0
+        },
+        "k": {
+          "type": "integer",
+          "minimum": -1000000000,
+          "maximum": 1000000000,
+          "default": 0
+        }
+      },
+      "required": [
+        "state"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_crt_join",
+    "description": "Reconstruct CRT108 state from mod4 and mod27 residues.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "mod4": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "mod27": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 26
+        }
+      },
+      "required": [
+        "mod4",
+        "mod27"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_oracle_audit",
+    "description": "Audit the exact locally authorized converter (fails closed if not configured).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_convert",
+    "description": "Convert using the exact authorized oracle, not a learned model. Source mode required.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "maxLength": 4096,
+          "description": "Input text",
+          "minLength": 1
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "cqn",
+            "cvn",
+            "cvss"
+          ],
+          "description": "Source form"
+        }
+      },
+      "required": [
+        "text",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "cvnss_inspect",
+    "description": "Inspect one CVN/CVSS token and all decoder candidates via authorized oracle.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "One token",
+          "minLength": 1
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "cvn",
+            "cvss"
+          ],
+          "description": "Source mode",
+          "default": "cvss"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  }
+]

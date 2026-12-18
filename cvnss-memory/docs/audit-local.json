@@ -1,0 +1,86 @@
+{
+  "schema": "bilabrain.knowledge/1",
+  "version": "0.1.0",
+  "as_of": "2026-12-18",
+  "knowledge_sha256": "2dba6a2be9ec4c4b3f7ec6ecb3b2958a6412d026cc3a1f397ed7ac82ffeb8629",
+  "catalog_sha256": "b09f0ca3e38ebaac3a145617ce90e17a31be3ea94ce318b4d51e93e01a2fd195",
+  "cards": 36,
+  "topics": [
+    "architecture",
+    "compiler",
+    "data",
+    "edge",
+    "governance",
+    "integration",
+    "language",
+    "math",
+    "memory",
+    "model",
+    "reasoning",
+    "signal",
+    "speech"
+  ],
+  "source_records": 59,
+  "registry": 49,
+  "discovery_repositories": 352,
+  "oracle_hash": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+  "notes": "Registry/discovery are not runtime audits; no user memories in knowledge store.",
+  "scope": "local reference conformance; not independent certification or vendor end-to-end",
+  "runtime": "v24.24.0",
+  "tests": {
+    "total": 35,
+    "passed": 35,
+    "failed": 0,
+    "exit": 0,
+    "output": [
+      "ℹ tests 35",
+      "ℹ pass 35",
+      "ℹ fail 0",
+      "ℹ duration_ms 407.830467"
+    ]
+  },
+  "mathematics": {
+    "base27_cases": 54,
+    "base27_total": 54,
+    "crt_cases": 108,
+    "crt_total": 108,
+    "valid_slots": 72
+  },
+  "adapters": {
+    "mcp": 14,
+    "openai": 14,
+    "claude": 14
+  },
+  "oracle": {
+    "checked": true,
+    "version": "5.0.0-audit-safe",
+    "sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+    "audit": {
+      "version": "5.0.0-audit-safe",
+      "sourceVersion": "4.1.0-pro",
+      "baseRows": 758,
+      "patch54Entries": 324,
+      "patch56Entries": 12,
+      "totalPatchEntries": 336,
+      "ambiguityGroups": 56,
+      "explicitCanonicalPolicies": 56,
+      "criticalCollisionGroups": 5,
+      "maxCandidateCount": 2,
+      "dataCorrections": 3,
+      "legacyForwardAliases": 1,
+      "silentReverseOverwrite": 0
+    },
+    "self_test": {
+      "ok": true,
+      "tests": 23,
+      "failures": []
+    }
+  },
+  "unverified": [
+    "independent linguistic/security audit",
+    "real vendor account MCP/Action connection",
+    "hosted deployment",
+    "upstream OwnBrain full regression",
+    "live raw source hash re-fetch outside connector"
+  ]
+}

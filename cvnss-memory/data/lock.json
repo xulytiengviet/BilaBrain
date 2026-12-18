@@ -1,0 +1,8 @@
+{
+  "schema": "bilabrain.lock/1",
+  "version": "0.1.0",
+  "sha256": {
+    "cards.json": "2dba6a2be9ec4c4b3f7ec6ecb3b2958a6412d026cc3a1f397ed7ac82ffeb8629",
+    "catalog.json": "b09f0ca3e38ebaac3a145617ce90e17a31be3ea94ce318b4d51e93e01a2fd195"
+  }
+}

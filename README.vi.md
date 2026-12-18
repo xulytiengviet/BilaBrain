@@ -1,3 +1,20 @@
+# BilaBrain — Bộ nhớ CVNSS4.0 cho AI/Agent
+
+**CVNSS Memory v0.1.0** · Long Ngo. Lớp tri thức chỉ đọc có 36 thẻ song ngữ, 57 tài liệu Git khóa commit/blob, danh mục 49 dự án và 352 kho công khai để khám phá; 14 công cụ cùng schema cho MCP, REST, SDK và plugin. [Hướng dẫn tích hợp](cvnss-memory/README.md) · [Báo cáo test](cvnss-memory/docs/audit-local.json). Giữ nguyên toàn bộ bộ nhớ riêng, phân quyền, lưu trữ và mã upstream OwnBrain.
+
+```sh
+cd cvnss-memory
+npm test
+node src/cli.mjs search "kiến trúc vòng CRT108"
+node src/cli.mjs mcp
+```
+
+Không nhúng converter chưa được phép phân phối hoặc dữ liệu cá nhân. Chưa triển khai cloud/đăng ký marketplace; có cấu hình và hướng dẫn host riêng.
+
+---
+
+## Tài liệu OwnBrain gốc (giữ nguyên)
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo.png" />
