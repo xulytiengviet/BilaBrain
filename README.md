@@ -9,7 +9,7 @@ node src/cli.mjs search "CVNSS4.0 Base27 CRT108"
 node src/cli.mjs mcp
 ```
 
-No licensed converter or private memory is bundled. Use the documented authorized oracle if available. Cloud hosting and individual vendor connections require separate configuration.
+No licensed converter or private memory is bundled. Use the documented authorized oracle if available. An owner-private ChatGPT Sites plugin (11 shared read-only tools) has been provisioned; see [hosted profile](cvnss-memory/docs/HOSTED.md). External vendor connections still require configuration.
 
 ---
 

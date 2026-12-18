@@ -53,7 +53,7 @@ tools = brain.tools("openai") # or "claude"
 # for each vendor tool_call/block: brain.dispatch_openai(call) or brain.dispatch_claude(block)
 ```
 
-API host must actually return tool_calls: tool support depends on selected model/account. SDK adapters don't make LLM calls, store vendor tokens or force agent tool use. For ChatGPT web import OpenAPI only after replacing placeholder server with HTTPS and configuring bearer auth; where supported, use remote MCP instead. For Claude Code, use plugin root or MCP config. For non-tool agents use static knowledge context/manual source links. No ChatGPT, DeepSeek, Claude or marketplace installation/deployment is claimed until separately tested with accounts.
+API host must actually return tool_calls: tool support depends on selected model/account. SDK adapters don't make LLM calls, store vendor tokens or force agent tool use. For ChatGPT web import OpenAPI only after replacing placeholder server with HTTPS and configuring bearer auth; where supported, use remote MCP instead. For Claude Code, use plugin root or MCP config. For non-tool agents use static knowledge context/manual source links. A separate owner-private ChatGPT Sites plugin was provisioned with the same knowledge digest and 11 read-only tools (see HOSTED.md). Its tool availability in a new chat still needs user verification; DeepSeek/Claude live accounts and public marketplace publication are not claimed.
 
 ## Source-owned existing integrations
 

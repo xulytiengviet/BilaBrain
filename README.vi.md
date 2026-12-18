@@ -9,7 +9,7 @@ node src/cli.mjs search "kiến trúc vòng CRT108"
 node src/cli.mjs mcp
 ```
 
-Không nhúng converter chưa được phép phân phối hoặc dữ liệu cá nhân. Chưa triển khai cloud/đăng ký marketplace; có cấu hình và hướng dẫn host riêng.
+Không nhúng converter chưa được phép phân phối hoặc dữ liệu cá nhân. Đã provision plugin ChatGPT riêng tư với 11 công cụ dùng chung; xem [hosted profile](cvnss-memory/docs/HOSTED.md). Chưa đăng ký marketplace công khai hoặc kiểm thử tài khoản vendor khác.
 
 ---
 

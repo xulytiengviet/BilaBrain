@@ -28,15 +28,15 @@
   "scope": "local reference conformance; not independent certification or vendor end-to-end",
   "runtime": "v24.24.0",
   "tests": {
-    "total": 35,
-    "passed": 35,
+    "total": 36,
+    "passed": 36,
     "failed": 0,
     "exit": 0,
     "output": [
-      "ℹ tests 35",
-      "ℹ pass 35",
+      "ℹ tests 36",
+      "ℹ pass 36",
       "ℹ fail 0",
-      "ℹ duration_ms 407.830467"
+      "ℹ duration_ms 559.585289"
     ]
   },
   "mathematics": {
@@ -79,7 +79,7 @@
   "unverified": [
     "independent linguistic/security audit",
     "real vendor account MCP/Action connection",
-    "hosted deployment",
+    "live hosted tool invocation in an authenticated chat",
     "upstream OwnBrain full regression",
     "live raw source hash re-fetch outside connector"
   ]

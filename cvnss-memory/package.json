@@ -16,11 +16,12 @@
     "bilabrain-memory": "./src/cli.mjs"
   },
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/conformance.test.mjs tests/worker.test.mjs",
     "generate": "node scripts/generate.mjs",
     "audit": "node scripts/audit.mjs",
     "mcp": "node src/cli.mjs mcp",
-    "serve": "node src/cli.mjs serve"
+    "serve": "node src/cli.mjs serve",
+    "build:worker": "node scripts/build_worker.mjs"
   },
   "files": [
     "src",
